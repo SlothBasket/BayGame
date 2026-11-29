@@ -1933,7 +1933,8 @@ void Engine::loop() {
             controls = requested_controls;
             batch.swap(commands);
         }
-        requested += wall * std::max(0.0, controls.speed);
+        if (!controls.unlimited)
+            requested += wall * std::max(0.0, controls.speed);
         auto begin = Clock::now();
         for (auto cmd : batch) {
             if (!wet(cmd.at))
@@ -1969,8 +1970,12 @@ void Engine::loop() {
                     schedule(i, sim + .2);
         }
         if (controls.speed > 0) {
-            while (!events.empty() && events.top().at <= requested && !stopping &&
-                   seconds(Clock::now() - begin) * 1000 < clamp(controls.cpu_ms, 1, 40)) {
+            double limit = std::max(requested, controls.unlimited ? sim + 60.0 : requested);
+            auto deadline = begin + std::chrono::microseconds(int(clamp(controls.cpu_ms, 1, 40) * 1000));
+            unsigned checked = 0;
+            while (!events.empty() && events.top().at <= limit && !stopping) {
+                if ((checked++ & 7u) == 0 && Clock::now() >= deadline)
+                    break;
                 Event e = events.top();
                 events.pop();
                 if (e.slot >= animals.size())
@@ -1981,8 +1986,11 @@ void Engine::loop() {
                 sim = std::max(sim, e.at);
                 update(e.slot);
             }
-            if (events.empty() || events.top().at > requested)
-                sim = requested;
+            if (events.empty() || events.top().at > limit)
+                sim = std::max(sim, limit);
+            // Unlimited work is demand-driven; no wall-clock target accumulates behind the worker.
+            if (controls.unlimited)
+                requested = std::max(requested, sim);
         }
         cpu_total += seconds(Clock::now() - begin) * 1000;
         if (seconds(Clock::now() - published_at) >= .05) {
@@ -1998,10 +2006,13 @@ void Engine::loop() {
             }
             events.swap(compact);
         }
+        if (controls.speed > 0 && (controls.unlimited || requested - sim > .02)) {
+            std::this_thread::yield();
+            continue;
+        }
         std::unique_lock<std::mutex> lock(mutex);
-        // Keep the CPU slice bounded, but do not spend five milliseconds asleep while work is queued.
-        int idle_ms = (controls.speed > 0 && requested - sim > .02) ? 1 : 5;
-        cv.wait_for(lock, std::chrono::milliseconds(idle_ms),
+        // Sleep only when paused or caught up; active work yields above.
+        cv.wait_for(lock, std::chrono::milliseconds(5),
                     [&] { return stopping.load() || !commands.empty(); });
     }
     publish();

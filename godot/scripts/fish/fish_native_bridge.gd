@@ -15,6 +15,7 @@ var poll_at := 0.0
 var revision := 0
 var transfer_ms := 0.0
 var cpu_limit_ms := 12.0
+var unlimited := false
 func initialize(population) -> bool:
  p=population
  if not ClassDB.class_exists("BaySimulation"): return false
@@ -45,7 +46,7 @@ func selected_code() -> int:
  return -1
 func tick(paused := false):
  var started := Time.get_ticks_usec();var now := started/1000000.0
- engine.set_controls({"speed":0 if paused else p.time_scale,"boat":p.simulation_detail.boat,"camera":p.simulation_detail.camera,"tide":p.ecology.tide_level_m,"lod":p.simulation_detail.enabled,"detailed":p.simulation_detail.detailed_m,"intermediate":p.simulation_detail.intermediate_m,"hysteresis":p.simulation_detail.hysteresis_m,"selected":selected_code(),"cpu_ms":cpu_limit_ms,"marker_span":marker_span})
+ engine.set_controls({"unlimited":unlimited,"speed":0 if paused else p.time_scale,"boat":p.simulation_detail.boat,"camera":p.simulation_detail.camera,"tide":p.ecology.tide_level_m,"lod":p.simulation_detail.enabled,"detailed":p.simulation_detail.detailed_m,"intermediate":p.simulation_detail.intermediate_m,"hysteresis":p.simulation_detail.hysteresis_m,"selected":selected_code(),"cpu_ms":cpu_limit_ms,"marker_span":marker_span})
  if now<poll_at: return
  poll_at=now+.05
  var snapshot: Dictionary=engine.read_view(view,selected_code())
@@ -112,4 +113,5 @@ func shutdown():
  p=null
 func report() -> String:
  if stats.is_empty(): return "Native simulation initializing"
- return "BayGame native worker | FPS %.1f | requested %.0fx\nSimulation %.2f s | queued %.2f s | CPU %.2f ms/s | transfer %.2f ms\nD/I/B %s | fish/bait/predators/bottom %s\nEvents %d | consumed %d | detached %d | rejoined %d\nNative record/mask allocation %.1f MiB | navigation %.1f ms total\n" % [Engine.get_frames_per_second(),p.time_scale,p.elapsed,p.time_debt,float(stats.cpu_ms)/maxf(.001,float(stats.wall)),transfer_ms,str(stats.levels),str(stats.population),stats.events,stats.consumed,stats.detached,stats.rejoined,float(stats.memory_bytes)/1048576.0,stats.navigation_ms]
+ var prefix: String="Maximum speed: continuous, limited by available throughput\n" if unlimited else ""
+ return prefix+"BayGame native worker | FPS %.1f | requested %s\nSimulation %.2f s | queued %.2f s | CPU %.2f ms/s | transfer %.2f ms\nD/I/B %s | fish/bait/predators/bottom %s\nEvents %d | consumed %d | detached %d | rejoined %d\nNative record/mask allocation %.1f MiB | navigation %.1f ms total\n" % [Engine.get_frames_per_second(),("Max" if unlimited else "%.0fx" % p.time_scale),p.elapsed,p.time_debt,float(stats.cpu_ms)/maxf(.001,float(stats.wall)),transfer_ms,str(stats.levels),str(stats.population),stats.events,stats.consumed,stats.detached,stats.rejoined,float(stats.memory_bytes)/1048576.0,stats.navigation_ms]

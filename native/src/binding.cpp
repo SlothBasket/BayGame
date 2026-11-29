@@ -272,6 +272,7 @@ class BaySimulation : public RefCounted {
         marker_span = number(d, "marker_span", 14000);
         bay::Controls c;
         c.speed = number(d, "speed", 1);
+        c.unlimited = bool(d.get("unlimited", false));
         c.tide = number(d, "tide", 0);
         c.cpu_ms = number(d, "cpu_ms", 12);
         c.detailed = number(d, "detailed", 700);

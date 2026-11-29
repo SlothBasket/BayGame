@@ -24,11 +24,13 @@ func run():
   var at:Vector2=game.fish.movement.nav.point(int(nodes[0]))
   game.camera.geo.east=at.x;game.camera.geo.south=at.y;game.fish_overlay.cache_view()
  await create_timer(3).timeout
+ var maximum:bool=OS.get_cmdline_user_args().has("--maximum")
  var sustain:bool=OS.get_cmdline_user_args().has("--sustain")
  var busy_zones:Array=game.fish.ecology.forage_zones.keys()
  busy_zones.sort_custom(func(a,b): return game.fish.ecology.forage_zones[a].size()>game.fish.ecology.forage_zones[b].size())
- for speed in ([40] if sustain else [20,40,60,80]):
+ for speed in ([1] if maximum else ([40] if sustain else [20,40,60,80])):
   game.fish.time_scale=speed
+  if maximum: game.fish.native.unlimited=true
   await create_timer(2).timeout
   var start:=Time.get_ticks_usec();var last:=start;var frame_times:Array[float]=[];var initial:float=game.fish.completed_time();var debt:float=game.fish.time_debt
   var max_debt:float=debt
@@ -46,7 +48,7 @@ func run():
    max_debt=maxf(max_debt,game.fish.time_debt)
    var now:=Time.get_ticks_usec();frame_times.append((now-last)/1000.0);last=now
   var wall:float=(Time.get_ticks_usec()-start)/1000000.0;frame_times.sort()
-  var result:Dictionary={"native":game.fish.native!=null,"speed":speed,"fps":frame_times.size()/wall,"p50":frame_times[frame_times.size()/2],"p95":frame_times[int(frame_times.size()*.95)],"max":frame_times[-1],"achieved":(game.fish.completed_time()-initial)/wall,"debt_delta":game.fish.time_debt-debt,"max_backlog_seconds":max_debt,"max_lag_wall_seconds":max_debt/speed,"memory":meter.process_memory()}
+  var result:Dictionary={"native":game.fish.native!=null,"maximum":maximum,"speed":speed,"fps":frame_times.size()/wall,"p50":frame_times[frame_times.size()/2],"p95":frame_times[int(frame_times.size()*.95)],"max":frame_times[-1],"achieved":(game.fish.completed_time()-initial)/wall,"debt_delta":game.fish.time_debt-debt,"max_backlog_seconds":max_debt,"max_lag_wall_seconds":max_debt/speed,"memory":meter.process_memory()}
   if game.fish.native!=null:
    result.worker=game.fish.native.stats
    result.hunting_ms_per_wall_second=(float(result.worker.get("hunting_ms",0))-hunting_start)/wall

@@ -80,10 +80,13 @@ var cached_span := 0.0
 var cached_center := Vector2.INF
 var trail := PackedVector2Array()
 var event_seen: Dictionary = {}
-const SPEEDS := [0.0,1.0,5.0,10.0,20.0,40.0]
+const SPEEDS := [0.0,1.0,5.0,10.0,20.0,40.0,60.0]
 const HUNT_RANK := {5:10,3:9,2:8,1:6,4:4}
 var hunt_selection_reason := ""
 var hunt_notice := ""
+const FISH_TEXTURES := [preload("res://assets/fish/redfish.svg"),preload("res://assets/fish/trout.svg"),preload("res://assets/fish/snook.svg"),preload("res://assets/fish/sheepshead.svg"),preload("res://assets/fish/tarpon.svg"),preload("res://assets/fish/jack.svg"),preload("res://assets/fish/flounder.svg"),preload("res://assets/fish/snapper.svg")]
+const BAIT_TEXTURES := [preload("res://assets/fish/fry.svg"),preload("res://assets/fish/sardine.svg"),preload("res://assets/fish/mojarra.svg"),preload("res://assets/fish/pinfish.svg"),preload("res://assets/fish/shrimp.svg"),preload("res://assets/fish/crab.svg"),preload("res://assets/fish/small_mullet.svg"),preload("res://assets/fish/large_mullet.svg")]
+const PREDATOR_TEXTURES := [preload("res://assets/fish/bull_shark.svg"),preload("res://assets/fish/blacktip_shark.svg"),preload("res://assets/fish/bonnethead.svg"),preload("res://assets/fish/dolphin.svg")]
 const COLORS := [Color(.68,.42,.22),Color(.62,.67,.54),Color(.64,.68,.51),Color(.88,.87,.8),Color(.78,.84,.84),Color(.7,.73,.5),Color(.4,.32,.2),Color(.63,.48,.40)]
 const BAIT_COLORS := [Color(.8,1,.9),Color(.35,.7,1),Color(1,.7,.4),Color(1,.9,.25),Color(1,.5,.7),Color(.8,.5,.3),Color(.55,1,.6),Color(.25,.8,.45)]
 var performance_label: Label
@@ -119,6 +122,7 @@ func valid_entity(kind: int,index: int) -> bool:
 func set_speed(value: int):
 	if not available(): return
 	var p=main.fish
+	if value!=0 and p.native!=null: p.native.unlimited=false
 	p.time_scale=SPEEDS[value]
 	refresh()
 func style() -> StyleBoxFlat:
@@ -161,6 +165,9 @@ func setup(game):
 	var title := Label.new();title.text="FISH LAB";title.add_theme_font_size_override("font_size",20);row.add_child(title)
 	button(row,"Hide UI",func(): set_ui_hidden(true))
 	button(row,"Player view",func(): set_player_view(true))
+	button(row,"Max speed",func():
+		if available() and main.fish.native!=null:
+			main.fish.native.unlimited=true;main.fish.time_scale=1.0;refresh())
 	player_exit=Button.new();player_exit.text="Return to Fish Lab";player_exit.position=Vector2(16,110)
 	player_exit.pressed.connect(func(): set_player_view(false));canvas.add_child(player_exit);player_exit.hide()
 	show_ui_button=Button.new();show_ui_button.text="Show Fish Lab UI";show_ui_button.position=Vector2(16,110)
@@ -386,9 +393,10 @@ func refresh():
 	for control in detail_controls: control.visible=advanced
 	var slow: bool=p.time_scale>0 and real_time>2 and actual_rate<p.time_scale*.9 and p.time_debt>maxf(1,p.time_scale*.5)
 	status.text="Paused" if p.time_scale<=0 else "%d×%s" % [p.time_scale," — running slower; CPU limit" if slow else ""]
+	if p.native!=null and p.native.unlimited: status.text="%s · actual %.1f× · %.2f days simulated" % ["Paused (Max speed)" if p.time_scale<=0 else "Max speed",actual_rate,p.elapsed/86400]
 	if not hunt_notice.is_empty(): status.text+="\n"+hunt_notice
 	if advanced: status.text+="\nActual %.2f× · queued %.1f s\nSimulated %.2f h · %.1f ms/frame" % [actual_rate,p.time_debt,p.completed_time()/3600,p.update_ms]
-	var speed_index := SPEEDS.find(p.time_scale)
+	var speed_index := -1 if p.native!=null and p.native.unlimited and p.time_scale>0 else SPEEDS.find(p.time_scale)
 	for i in range(speed_buttons.size()): speed_buttons[i].set_pressed_no_signal(i==speed_index)
 	if entity==Entity.NONE:
 		column_indicator.hide()
@@ -552,29 +560,16 @@ func path_line(path: PackedVector2Array,cursor: int,start: Vector2,mpp: float,co
 	var line := PackedVector2Array([start]);var origin := Vector2(main.origin.east,main.origin.south)
 	for i in range(cursor,path.size()): line.append(path[i]-origin)
 	if line.size()>1: draw_polyline(line,color,1.5*mpp,true)
-func draw_fish_marker(at: Vector2,species: int,length_cm: float,direction: Vector2,mpp: float):
-	# Build the basis explicitly: nose follows the geographic heading, width is perpendicular.
-	# Total nose-to-tail length has one common inch scale for every species.
-	var inches: float=maxf(1.0,length_cm/2.54)
-	var half_length: float=(3.0+inches*.32)*mpp
-	var breadth: float=[.30,.26,.28,.52,.25,.43,.62,.36][species]
-	var forward: Vector2=direction.normalized() if direction.length_squared()>.01 else Vector2.RIGHT
-	var side := Vector2(-forward.y,forward.x)
-	draw_set_transform_matrix(Transform2D(forward*half_length,side*half_length*breadth,at))
-	# A pointed nose, tapered tail stock and forked tail make direction unambiguous.
-	draw_colored_polygon(PackedVector2Array([Vector2(-1,-.65),Vector2(-.78,0),Vector2(-1,.65),Vector2(-.55,.20),Vector2(-.55,-.20)]),COLORS[species].darkened(.18))
-	draw_colored_polygon(PackedVector2Array([Vector2(1,0),Vector2(.7,-.65),Vector2(.2,-1),Vector2(-.3,-.8),Vector2(-.7,-.18),Vector2(-.7,.18),Vector2(-.3,.8),Vector2(.2,1),Vector2(.7,.65)]),COLORS[species])
-	if species==3:
-		for x in [-.35,-.1,.15,.4,.65]:
-			var edge: float=.85-absf(float(x)-.1)*.5
-			draw_line(Vector2(x,-edge),Vector2(x,edge),Color(.08,.09,.09),.13,true)
-	elif species in [2,7]: draw_line(Vector2(-.55,0),Vector2(.7,0),Color(.18,.21,.17),.12,true)
-	elif species in [1,6]:
-		for spot in [Vector2(-.3,-.3),Vector2(0,.3),Vector2(.4,-.25)]: draw_circle(spot,.10,Color(.17,.2,.13))
-	elif species==0: draw_circle(Vector2(-.53,0),.14,Color(.1,.12,.1))
-	else: draw_line(Vector2(-.35,-.35),Vector2(.55,-.35),Color(.34,.42,.36),.12,true)
-	draw_circle(Vector2(.69,-.23),.075,Color(.07,.08,.08))
+func draw_animal_marker(at: Vector2,texture: Texture2D,length_cm: float,direction: Vector2,mpp: float):
+	# Common nose-to-tail scale, independent of species. SVGs provide body proportions.
+	# A readable minimum at map scale; actual geographic length at extreme close-up.
+	var length: float=maxf(length_cm*.01,(4.0+maxf(1,length_cm/2.54)*.48)*mpp)
+	var angle: float=direction.angle() if direction.length_squared()>.01 else 0.0
+	draw_set_transform(at,angle)
+	draw_texture_rect(texture,Rect2(-length*.5,-length*.25,length,length*.5),false)
 	draw_set_transform(Vector2.ZERO)
+func draw_fish_marker(at: Vector2,species: int,length_cm: float,direction: Vector2,mpp: float):
+	draw_animal_marker(at,FISH_TEXTURES[species],length_cm,direction,mpp)
 
 func _draw():
 	if main==null or main.fish==null: return
@@ -606,7 +601,7 @@ func _measured_draw():
 			if not a.get("active",true) or a.quantity<1: continue
 			var pos: Vector2=observed_position(1,index)
 			if not view_bounds.has_point(pos): continue
-			if not a.get("individual",false) and (main.camera.span<600 or (entity==Entity.BAIT and entity_index==index)):
+			if not a.get("individual",false) and entity==Entity.BAIT and entity_index==index:
 				var axes: Vector2=a.get("native_axes",Vector2(p.hunting.school_radius(index),p.hunting.school_radius(index)*.55))
 				var forward: Vector2=a.get("heading",Vector2.RIGHT)
 				var side := Vector2(-forward.y,forward.x)
@@ -616,11 +611,20 @@ func _measured_draw():
 					footprint.append(pos-origin+forward*cos(angle)*axes.x+side*sin(angle)*axes.y)
 				draw_polyline(footprint,Color(.5,.85,1,.55),mpp,true)
 
-			pos-=origin;var color: Color=Color(1,.35,.85) if a.get("temporary",false) else BAIT_COLORS[int(a.kind)];var radius: float=(2.5 if a.get("individual",false) else clampf(4+sqrt(a.quantity)*.6,4,15))*mpp
-			if a.kind in [4,5]: draw_rect(Rect2(pos-Vector2.ONE*radius,Vector2.ONE*radius*2),color,false,mpp)
-			else: draw_circle(pos,radius,color,false,1.5*mpp)
-			if a.get("fear",0)>.2: draw_circle(pos,radius*(1+a.fear*.8),Color(1,.4,.5,.6),false,mpp)
-			var direction: Vector2=a.get("heading",Vector2.ZERO);draw_line(pos,pos+direction*(radius+8*mpp),color,1.5*mpp)
+			pos-=origin
+			var color: Color=Color(1,.35,.85) if a.get("temporary",false) else BAIT_COLORS[int(a.kind)]
+			var direction: Vector2=a.get("heading",Vector2.RIGHT)
+			var individual: bool=a.get("individual",false)
+			draw_animal_marker(pos,BAIT_TEXTURES[int(a.kind)],float(a.size_cm),direction,mpp)
+			# A bounded cluster denotes an aggregate school, not extra simulated individuals.
+			if not individual and a.quantity>=3 and main.camera.span<600:
+				var axes: Vector2=a.get("native_axes",Vector2(2,1))
+				var side := Vector2(-direction.y,direction.x)
+				for offset in [Vector2(-.45,-.4),Vector2(.3,.4)]:
+					var member: Vector2=pos+direction*offset.x*axes.x+side*offset.y*axes.y
+					draw_animal_marker(member,BAIT_TEXTURES[int(a.kind)],float(a.size_cm),direction,mpp)
+			if a.get("temporary",false): draw_arc(pos,5*mpp,PI*.7,PI*1.3,6,color,mpp,true)
+			if a.get("fear",0)>.2: draw_arc(pos,7*mpp,PI*.65,PI*1.35,8,Color(1,.4,.5,.6),mpp,true)
 			if main.camera.span<250 or (entity==Entity.BAIT and entity_index==index): caption(pos,"%s #%d ≈%.0f" % [eco.FORAGE_NAMES[int(a.kind)],a.id,a.quantity],mpp,color)
 	if overview:
 		for n in range(dots.size()):
@@ -632,10 +636,7 @@ func _measured_draw():
 			if entity==Entity.BAIT:
 				var hunt: Dictionary=p.hunting.state(-i-1)
 				if hunt.kind==0 and hunt.target==entity_index and int(hunt.get("target_id",-1))==int(eco.forage[entity_index].id): draw_line(at-origin,observed_position(1,entity_index)-origin,Color(1,.4,.2,.65),mpp)
-			var pos := at-origin;var r := 7*mpp
-			draw_set_transform(pos)
-			draw_colored_polygon(PackedVector2Array([Vector2(0,-r),Vector2(r,r),Vector2(-r,r)]),Color(.35,.9,1) if a.kind==3 else Color(1,.3,.2))
-			draw_set_transform(Vector2.ZERO)
+			draw_animal_marker(at-origin,PREDATOR_TEXTURES[int(a.kind)],float(a.size_cm),a.get("heading",Vector2.RIGHT),mpp)
 	for site in p.food_web.site_areas:
 		var area: Dictionary=p.food_web.areas[site];var at: Vector2=p.movement.nav.point(int(area.nodes[0]))
 		if not view_bounds.has_point(at): continue

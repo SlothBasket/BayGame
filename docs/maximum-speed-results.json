@@ -1,0 +1,282 @@
+{
+  "fixed_speed_sweep": [
+    {
+      "achieved": 20.0824391170795,
+      "debt_delta": 0.0,
+      "fps": 60.0225636861391,
+      "hunting_ms_per_wall_second": 77.0768781593814,
+      "max": 33.313,
+      "max_backlog_seconds": 0.0,
+      "max_lag_wall_seconds": 0.0,
+      "memory": {
+        "private_bytes": 1313292288,
+        "working_set": 1177559040
+      },
+      "native": true,
+      "p50": 16.666,
+      "p95": 16.826,
+      "speed": 20,
+      "worker": {
+        "backlog": 0.0,
+        "bait_counts": [
+          19255,
+          9007,
+          1875
+        ],
+        "conservation_error": 0,
+        "consumed": 15306,
+        "cpu_ms": 6509.4739,
+        "created": 29355,
+        "detached": 10771,
+        "events": 2697185,
+        "hunting_ms": 1786.19650000772,
+        "initial_units": 2117040,
+        "levels": [
+          120,
+          778,
+          37166
+        ],
+        "memory_bytes": 101565472,
+        "navigation_ms": 287.453600000583,
+        "population": [
+          7847,
+          30137,
+          80,
+          1641
+        ],
+        "prey_units": 2001258,
+        "queries": 801849,
+        "records": 44694,
+        "rejoined": 11831,
+        "requested": 446.224789099999,
+        "routes": 754390,
+        "time": 446.224789099999,
+        "units": 2131089,
+        "wall": 29.3053513999999
+      }
+    },
+    {
+      "achieved": 39.9684405252482,
+      "debt_delta": 0.0,
+      "fps": 60.0223747020434,
+      "hunting_ms_per_wall_second": 140.952331688646,
+      "max": 33.356,
+      "max_backlog_seconds": 0.0855657662513067,
+      "max_lag_wall_seconds": 0.00213914415628267,
+      "memory": {
+        "private_bytes": 1330810880,
+        "working_set": 1182769152
+      },
+      "native": true,
+      "p50": 16.672,
+      "p95": 17.406,
+      "speed": 40,
+      "worker": {
+        "backlog": 0.0,
+        "bait_counts": [
+          18557,
+          7011,
+          2323
+        ],
+        "conservation_error": 0,
+        "consumed": 37352,
+        "cpu_ms": 17860.2279,
+        "created": 46641,
+        "detached": 28476,
+        "events": 8066629,
+        "hunting_ms": 4882.83409999626,
+        "initial_units": 2117040,
+        "levels": [
+          131,
+          745,
+          34790
+        ],
+        "memory_bytes": 101565472,
+        "navigation_ms": 795.454499966097,
+        "population": [
+          7695,
+          27891,
+          80,
+          1641
+        ],
+        "prey_units": 1998814,
+        "queries": 2102735,
+        "records": 44694,
+        "rejoined": 27087,
+        "requested": 1322.4599471,
+        "routes": 2373218,
+        "time": 1322.4599471,
+        "units": 2126329,
+        "wall": 51.2340409999998
+      }
+    },
+    {
+      "achieved": 59.9393985053144,
+      "debt_delta": 0.0,
+      "fps": 60.0401864315278,
+      "hunting_ms_per_wall_second": 190.70961351112,
+      "max": 33.42,
+      "max_backlog_seconds": 0.587304195441902,
+      "max_lag_wall_seconds": 0.00978840325736504,
+      "memory": {
+        "private_bytes": 1316794368,
+        "working_set": 1181233152
+      },
+      "native": true,
+      "p50": 16.662,
+      "p95": 16.854,
+      "speed": 60,
+      "worker": {
+        "backlog": 0.0,
+        "bait_counts": [
+          17985,
+          5656,
+          2569
+        ],
+        "conservation_error": 0,
+        "consumed": 69284,
+        "cpu_ms": 32646.3120999999,
+        "created": 74542,
+        "detached": 57331,
+        "events": 15886475,
+        "hunting_ms": 9078.1418999434,
+        "initial_units": 2117040,
+        "levels": [
+          108,
+          773,
+          32940
+        ],
+        "memory_bytes": 101565472,
+        "navigation_ms": 1574.69719989857,
+        "population": [
+          7531,
+          26210,
+          80,
+          1641
+        ],
+        "prey_units": 1996252,
+        "queries": 3845944,
+        "records": 44694,
+        "rejoined": 51868,
+        "requested": 2641.9871211,
+        "routes": 4848930,
+        "time": 2641.9871211,
+        "units": 2122298,
+        "wall": 73.2684721
+      }
+    },
+    {
+      "achieved": 79.8969029364075,
+      "debt_delta": 5.02450844536816,
+      "fps": 60.0223117076093,
+      "hunting_ms_per_wall_second": 237.699004441945,
+      "max": 33.358,
+      "max_backlog_seconds": 5.22973049121174,
+      "max_lag_wall_seconds": 0.0653716311401467,
+      "memory": {
+        "private_bytes": 1312567296,
+        "working_set": 1181810688
+      },
+      "native": true,
+      "p50": 16.667,
+      "p95": 16.777,
+      "speed": 80,
+      "worker": {
+        "backlog": 5.15712286475991,
+        "bait_counts": [
+          17447,
+          4840,
+          2488
+        ],
+        "conservation_error": 0,
+        "consumed": 109421,
+        "cpu_ms": 50595.9496999998,
+        "created": 111264,
+        "detached": 95550,
+        "events": 25762771,
+        "hunting_ms": 14311.4280997831,
+        "initial_units": 2117040,
+        "levels": [
+          104,
+          750,
+          31294
+        ],
+        "memory_bytes": 101565472,
+        "navigation_ms": 2646.10070008469,
+        "population": [
+          7293,
+          24775,
+          80,
+          1641
+        ],
+        "prey_units": 1994066,
+        "queries": 5978209,
+        "records": 44694,
+        "rejoined": 84821,
+        "requested": 4404.87895910001,
+        "routes": 8008283,
+        "time": 4399.72183623525,
+        "units": 2118883,
+        "wall": 95.3341662999999
+      }
+    }
+  ],
+  "maximum_with_new_graphics": [
+    {
+      "achieved": 75.64824694694,
+      "debt_delta": 0.0,
+      "fps": 60.0293619053769,
+      "hunting_ms_per_wall_second": 230.528404334816,
+      "max": 16.923,
+      "max_backlog_seconds": 0.0,
+      "max_lag_wall_seconds": 0.0,
+      "maximum": true,
+      "memory": {
+        "private_bytes": 1314390016,
+        "working_set": 1179484160
+      },
+      "native": true,
+      "p50": 16.667,
+      "p95": 16.754,
+      "speed": 1,
+      "worker": {
+        "backlog": 0.0,
+        "bait_counts": [
+          18386,
+          6555,
+          2540
+        ],
+        "conservation_error": 0,
+        "consumed": 46473,
+        "cpu_ms": 18799.6032,
+        "created": 54442,
+        "detached": 34784,
+        "events": 10004408,
+        "hunting_ms": 5109.24440000463,
+        "initial_units": 2117040,
+        "levels": [
+          127,
+          753,
+          34347
+        ],
+        "memory_bytes": 101565472,
+        "navigation_ms": 911.397899954003,
+        "population": [
+          7666,
+          27481,
+          80,
+          1641
+        ],
+        "prey_units": 1998444,
+        "queries": 2545686,
+        "records": 44694,
+        "rejoined": 32468,
+        "requested": 1639.61354640351,
+        "routes": 2991179,
+        "time": 1639.61354640351,
+        "units": 2125009,
+        "wall": 29.1708696
+      }
+    }
+  ]
+}

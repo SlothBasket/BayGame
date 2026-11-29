@@ -145,7 +145,7 @@ struct Controls {
     double speed = 1, tide = 0, detailed = 700, intermediate = 2200, hysteresis = 150, cpu_ms = 12;
     V boat, camera;
     int selected = -1;
-    bool lod = true;
+    bool lod = true, unlimited = false;
 };
 struct Command {
     int kind = 0, species = 0;
