@@ -372,6 +372,34 @@ body{font-size:15px}
 @media(max-width:760px){.overview-context{padding:14px}.context-item{padding:14px}.context-item p{font-size:14px}.context-item .context-kicker{font-size:17px}.overview-context-head strong{white-space:normal}.overview-context-head h2{font-size:22px}}
 @media(max-width:620px){.store-stat{font-size:28px}.kpi span{font-size:11px}.kpi b{font-size:24px}.overall-engagement-stats strong{font-size:20px!important}}
 
+
+/* Separate YoY follower growth from net gains as a share of follower counts */
+.aud-growth-primary{margin:12px 0 16px;padding:13px 14px;border:1px solid var(--line);border-radius:11px;background:var(--soft)}
+.aud-growth-label{font-size:12px;font-weight:800;color:var(--dark);line-height:1.4}
+.aud-growth-headline{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 15px;margin:5px 0 10px}
+.aud-growth-headline>strong{font-size:30px;line-height:1.15;letter-spacing:-.025em;color:var(--positive)}
+.aud-growth-headline>span{font-size:13px;color:var(--muted)}
+.aud-growth-headline>span b{color:var(--positive)}
+.aud-growth-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.aud-growth-row b{font-size:15px;display:block}
+.aud-growth-row small{font-size:12px;color:var(--muted);display:block;margin-top:3px}
+.aud-growth-row>strong{font-size:23px;font-weight:900;color:var(--positive);white-space:nowrap}
+.aud-share-section{padding-top:13px;border-top:1px solid var(--line)}
+.aud-share-section h3{margin:0 0 5px;font-size:15px;line-height:1.4;color:var(--dark)}
+.aud-share-section p{font-size:12px;line-height:1.45}
+.aud-share-grid{margin:9px 0}
+.aud-share-row{display:grid;grid-template-columns:minmax(65px,.7fr) minmax(0,1fr) minmax(0,1fr);gap:9px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.aud-share-row>b{font-size:12px}
+.aud-share-header{font-size:12px;font-weight:800;color:var(--muted);align-items:start}
+.aud-share-header small{display:block;font-size:10px;font-weight:600;margin-top:3px}
+.aud-share-track{height:7px;border-radius:5px;overflow:hidden;background:var(--line)}
+.aud-share-track>span{height:100%;display:block;background:var(--positive);border-radius:5px}
+.aud-share-values{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:2px 5px;margin-top:4px}
+.aud-share-values strong{font-size:13px;color:var(--positive);font-weight:800}
+.aud-share-values small{font-size:10px;color:var(--muted);white-space:nowrap}
+.aud-share-section .aud-share-note{font-size:11px;color:var(--muted);line-height:1.5}
+@media(max-width:420px){.aud-growth-primary{padding:10px}.aud-growth-headline>strong{font-size:28px}.aud-share-row{gap:6px}.aud-share-values{display:block}.aud-share-values small{display:block;margin-top:2px}}
+
 </style></head><body><div class="shell">
 <div class="topbar"><div class="navline"><div><div class="product-title">FFO Social Dashboard</div><div class="tabs">
 <button type="button" class="tab active" data-page="overview">Overview</button><button type="button" class="tab" data-page="stpete">St. Pete</button><button type="button" class="tab" data-page="tampa">Tampa</button><button type="button" class="tab" data-page="lakeland">Lakeland</button><button type="button" class="tab" data-page="audit">Audit</button>
@@ -429,14 +457,25 @@ body{font-size:15px}
     </div>
     <div class="context-item">
       <span class="context-kicker">Audience growth</span>
-      <p>From January through November, all three stores gained more net Facebook followers than last year. Combined net follows increased from 943 to <span class="context-number">2,052 (+117.6%)</span>. St. Pete <span class="context-number">+70%</span>, Tampa <span class="context-number">+193%</span>, Lakeland <span class="context-number">+66%</span>.</p>
-    <p style="margin-top:9px"><b>Instagram audience growth • Jan–Oct 2026:</b> All three pages gained followers after accounting for unfollows. Net new followers represent the following share of each page's current follower count:</p>
-      <div class="ig-growth-list" style="display:grid;gap:7px;margin:9px 0">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span><b>St. Pete</b><br><span style="font-size:10px;color:var(--muted)">1,365 follows − 550 unfollows</span><br><span style="font-size:10px;color:var(--muted)"><b>815 net new / 6,669 current followers</b></span></span><strong class="context-number" style="font-size:19px">12.2%</strong></div>
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--line);padding-top:7px"><span><b>Tampa</b><br><span style="font-size:10px;color:var(--muted)">1,470 follows − 980 unfollows</span><br><span style="font-size:10px;color:var(--muted)"><b>490 net new / 12,544 current followers</b></span></span><strong class="context-number" style="font-size:19px">3.9%</strong></div>
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--line);padding-top:7px"><span><b>Lakeland</b><br><span style="font-size:10px;color:var(--muted)">501 follows − 227 unfollows</span><br><span style="font-size:10px;color:var(--muted)"><b>274 net new / 1,822 current followers</b></span></span><strong class="context-number" style="font-size:19px">15.0%</strong></div>
+      <p><b>Facebook net follower growth is up at every store.</b> All three stores gained more net followers than last year.</p>
+      <div class="aud-growth-primary">
+        <div class="aud-growth-label">Combined net Facebook follows • Jan – Nov 2025 vs 2026</div>
+        <div class="aud-growth-headline"><strong>+117.6%</strong><span>943 → <b>2,052</b> net follows</span></div>
+        <div class="aud-growth-rows"><div class="aud-growth-row"><div><b>St. Pete</b><small>119 → 202 net follows</small></div><strong>+69.7%</strong></div>
+<div class="aud-growth-row"><div><b>Tampa</b><small>381 → 1,116 net follows</small></div><strong>+192.9%</strong></div>
+<div class="aud-growth-row"><div><b>Lakeland</b><small>443 → 734 net follows</small></div><strong>+65.7%</strong></div></div>
       </div>
-      <p style="font-size:10px;color:var(--muted)">Calculated as (follows − unfollows) ÷ current follower count.</p>
+      <div class="aud-share-section">
+        <h3>How much of our follower base is this year's net growth?</h3>
+        <p>Net follows this year as a share of each page's follower count. These percentages are <b>not</b> year-over-year growth rates.</p>
+        <div class="aud-share-grid">
+          <div class="aud-share-row aud-share-header"><span>Store</span><span>Facebook<small>Jan – Nov 2026</small></span><span>Instagram<small>Jan – Oct 2026</small></span></div>
+          <div class="aud-share-row"><b>St. Pete</b><div class="aud-share-cell"><div class="aud-share-track" role="img" aria-label="3.7% of follower count"><span style="width:3.7%"></span></div><div class="aud-share-values"><strong>3.7%</strong><small>202 / 5,478</small></div></div><div class="aud-share-cell"><div class="aud-share-track" role="img" aria-label="12.2% of follower count"><span style="width:12.2%"></span></div><div class="aud-share-values"><strong>12.2%</strong><small>815 / 6,669</small></div></div></div>
+<div class="aud-share-row"><b>Tampa</b><div class="aud-share-cell"><div class="aud-share-track" role="img" aria-label="8.8% of follower count"><span style="width:8.8%"></span></div><div class="aud-share-values"><strong>8.8%</strong><small>1,116 / 12,649</small></div></div><div class="aud-share-cell"><div class="aud-share-track" role="img" aria-label="3.9% of follower count"><span style="width:3.9%"></span></div><div class="aud-share-values"><strong>3.9%</strong><small>490 / 12,544</small></div></div></div>
+<div class="aud-share-row"><b>Lakeland</b><div class="aud-share-cell"><div class="aud-share-track" role="img" aria-label="22.1% of follower count"><span style="width:22.1%"></span></div><div class="aud-share-values"><strong>22.1%</strong><small>734 / 3,325</small></div></div><div class="aud-share-cell"><div class="aud-share-track" role="img" aria-label="15.0% of follower count"><span style="width:15.0%"></span></div><div class="aud-share-values"><strong>15.0%</strong><small>274 / 1,822</small></div></div></div>
+        </div>
+        <p class="aud-share-note">Green bars represent net gains relative to total followers. Instagram year-over-year audience growth is not shown because a complete 2025 comparison is unavailable; Instagram figures are from the last supplied snapshot.</p>
+      </div>
     </div>
     <div class="context-item outlier">
       <span class="context-kicker">Why Tampa's October comparison is different</span>
