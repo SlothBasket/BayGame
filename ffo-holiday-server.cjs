@@ -125,7 +125,8 @@ function reconcileCatalogPrices(page){
  }
  return page.replace(/const original=(\[.*?\]);\nconst dates=/s,()=> 'const original='+JSON.stringify(rows)+';\nconst dates=')
  .replace("r.reference==='Edited reference'?'Edited':r.reference==='Lightspeed regular price'?'Lightspeed':'Prior ref.'","r.reference==='Edited reference'?'Edited':r.reference==='Lightspeed regular price'?'Lightspeed':'Prior ref.'")
- .replace("${r.note?`<div class=\"sub\">${esc(r.note)}</div>`:''}","${r.catalogNote?`<div class=\"sub\">${esc(r.catalogNote)}</div>`:''}${r.note?`<div class=\"sub\">Prior proposal notes: ${esc(r.note)}</div>`:''}")
+ .replace("${r.note?`<div class=\"sub\">${esc(r.note)}</div>`:''}","")
+ .replace("${esc(r.store)} · ${dates[r.day].name} · ${esc(r.cat)}","${esc(r.store)} · ${esc(r.cat)}")
  .replace("r.reference==='Edited reference'?'Edited':'Prior ref.'","r.reference==='Edited reference'?'Edited':r.reference==='Lightspeed regular price'?'Lightspeed':'Prior ref.'")
  .replace("</span></td><td><input class=\"priceinput offer\"","</span>${r.lightspeedRet!=null?`<div class=\"sub\">Catalog: ${dollars(r.lightspeedRet)}${r.unit==='yd'?'/yd':''}${r.ret!==r.lightspeedRet?' · differs from saved value':''}</div>`:''}</td><td><input class=\"priceinput offer\"")
  .replace('<option value="alternatives">Additional manager options</option>','<option value="alternatives">Additional manager options</option><option value="needs_discount">Does not beat 20% / missing price</option><option value="catalog_difference">Saved price differs from Lightspeed</option>')
