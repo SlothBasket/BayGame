@@ -157,6 +157,10 @@ function addManualControls(html){
  return html;
 }
 function addCatalogControls(html){return html.replace('<div class="manual-grid">',"<div class=\"catalog-box\"><label for=\"catalogQuery\">Find in Lightspeed catalog</label><div class=\"catalog-query\"><input id=\"catalogQuery\" type=\"search\" placeholder=\"SKU, UPC, System ID or product name\" maxlength=\"150\"><button type=\"button\" class=\"action\" id=\"catalogSearch\">Search</button></div><p id=\"catalogMessage\" role=\"status\"></p><div id=\"catalogResults\"></div></div><div class=\"manual-grid\">").replace('<div class="manual-stats">',"<div class=\"catalog-suggest\"><button class=\"action\" type=\"button\" id=\"suggestPrice\">Suggest sale price</button><span id=\"catalogSuggestion\" class=\"sub\"></span></div><div class=\"manual-stats\">").replace('</style>',".catalog-box{padding:10px;border:1px solid #bdd4d3;border-radius:7px;background:#f5faf9;margin:10px 0}.catalog-box label{font-size:12px;font-weight:700}.catalog-query{display:flex;gap:6px;margin:5px 0}.catalog-query input{flex:1;min-width:0;border:1px solid #ccd9dd;border-radius:6px;padding:8px;font:inherit}#catalogMessage{font-size:12px;margin:4px 0;color:var(--muted)}#catalogResults{max-height:180px;overflow:auto}.catalog-match{display:block;text-align:left;background:white;border:1px solid #d3e1e2;border-radius:5px;padding:7px;margin:4px 0;width:100%;color:var(--ink)}.catalog-match strong,.catalog-match span{display:block}.catalog-match span{font-size:11px;color:var(--muted)}.catalog-suggest{display:flex;gap:10px;align-items:center;margin:8px 0}.catalog-suggest .sub{margin:0}</style>");}
+function addExportIDs(html){
+ const replacements=[["$('export').onclick=()=>{","$('export').onclick=async()=>{const exportButton=$('export'), snapshot=get().map(r=>({...r})),exportStore=store;exportButton.disabled=true;const oldLabel=exportButton.textContent;exportButton.textContent='Matching System IDs…';let catalogMatches=[];try{const res=await fetch('/api/catalog/export-match',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:snapshot.map(r=>({name:r.name,sku:r.sku||''}))})});if(!res.ok)throw Error('Catalog lookup unavailable');const j=await res.json();if(!Array.isArray(j.matches)||j.matches.length!==snapshot.length)throw Error('Incomplete catalog lookup');catalogMatches=j.matches;}catch(e){alert('Catalog lookup unavailable. The CSV will still export, but System IDs will be blank and flagged for review.');}finally{exportButton.disabled=false;exportButton.textContent=oldLabel;}const matchAt=i=>catalogMatches[i]||{status:'Catalog unavailable'};"],["'Manual entry','SKU / System ID'","'Manual entry','SKU / System ID','System ID','Catalog match status','Catalog description','UPC','Custom SKU','Manufacturer SKU'"],["...get().map(r=>[","...snapshot.map((r,i)=>["],["r.status,r.note,r.manual?'Yes':'',r.sku??''])","r.status,r.note,r.manual?'Yes':'',r.sku??'',matchAt(i).system_id??'',matchAt(i).status,matchAt(i).name??'',matchAt(i).upc??'',matchAt(i).sku??'',matchAt(i).msku??''])"],["a.download='FFO_Doorbusters_'+store.replace","a.download='FFO_Doorbusters_'+exportStore.replace"]];
+ for(const [a,b] of replacements){if(!html.includes(a))throw Error('Export patch anchor missing: '+a);html=html.replace(a,()=>b);}return html;
+}
 const renderedPage=addCatalogControls(addManualControls(addReviewControls(cleanProductCells(sourcePage))))
  .replace("['ret','Retail ref.']","['ret','Regular price']")
  .replace("['save','Customer saves']","['save','Savings / 20% comparison']")
@@ -166,6 +170,7 @@ const renderedPage=addCatalogControls(addManualControls(addReviewControls(cleanP
  .replace('<div class="scrollhint">','<div style="padding:0 18px 12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span id="syncstatus" role="status" style="font-weight:650;color:#0b737b">Checking shared storage…</span><button class="action" id="localdraft" hidden>Export previous local draft</button></div><div class="scrollhint">')
  .replace('Local edits are saved in this browser when supported; export CSV to preserve or share changes.','When shared storage is connected, individual price and decision changes are saved to the database. If local-only mode is shown, changes stay in this browser. Export CSV for backups. The free database expires January 2, 2027.')
  .replace(/\$\('body'\)\.addEventListener\('input',[\s\S]*?(?=\$\('export'\)\.onclick=)/,()=>sharedClient);
+const exportPage=addExportIDs(renderedPage);
 if(renderedPage.includes('id="reset"')||renderedPage.includes("Restore all original proposed")||!renderedPage.includes('id="syncstatus"')) throw new Error('Dashboard patch failed');
 
 const manualCategories={"Lee Fisher products":0,"Tackle storage":0,"Fly fishing":0,"Rods":1,"Terminal tackle":1,"Lures":1,"Combos":2,"Tools & accessories":2,"Respooling · by the yard":2,"Packaged line & leaders":2,"Apparel":3,"Footwear":3,"Sunglasses":3,"Coolers":3,"Drinkware":3};
@@ -326,6 +331,16 @@ async function catalogDB(){
  })().catch(e=>{catalogSetup=null;throw e;});
  await catalogSetup;return db;
 }
+function resolveExportMatch(rows, supplied){
+ const key=String(supplied||'').trim().toLowerCase();
+ const candidates=key?rows.filter(c=>[c.system_id,c.upc,c.ean,c.sku,c.msku,c.vendorid].some(v=>String(v||'').trim().toLowerCase()===key)):rows;
+ const ids=new Set(candidates.map(c=>c.system_id));
+ if(!ids.size)return {status:key?'Identifier/name mismatch or not found':'No exact description match'};
+ if(ids.size!==1)return {status:'Ambiguous: '+ids.size+' System IDs'};
+ const c=candidates[0];
+ if(!/^\d+$/.test(String(c.system_id)))return {status:'Invalid System ID'};
+ return {status:key?'Matched - identifier and description':'Matched - exact description',system_id:String(c.system_id),name:c.name,upc:c.upc,sku:c.sku,msku:c.msku};
+}
 async function catalogAPI(req,res,url){
  if(!valid(req))return json(res,401,{error:'Sign in again'});
  try{
@@ -333,6 +348,17 @@ async function catalogAPI(req,res,url){
   if(url.pathname==='/api/catalog/status'&&req.method==='GET'){
    const q=await db.query('SELECT source_rows,loaded_rows,imported_at FROM holiday_catalog_meta WHERE id=1');
    return json(res,200,{catalog:q.rows[0]||null});
+  }
+  if(url.pathname==='/api/catalog/export-match'&&req.method==='POST'){
+   if(!String(req.headers['content-type']||'').startsWith('application/json'))return json(res,415,{error:'JSON required'});
+   let body='';for await(const b of req){body+=b;if(body.length>1024*1024)return json(res,413,{error:'Export too large'});}
+   let input;try{input=JSON.parse(body);}catch{return json(res,400,{error:'Invalid JSON'});}
+   if(!Array.isArray(input?.items)||input.items.length>2000||input.items.some(x=>!x||typeof x.name!=='string'||x.name.length>300||typeof x.sku!=='string'||x.sku.length>100))return json(res,400,{error:'Invalid export rows'});
+   const norm=v=>v.trim().replace(/\s+/g,' ').toLowerCase();
+   const names=[...new Set(input.items.map(x=>norm(x.name)))];
+   const q=await db.query("SELECT system_id,name,upc,ean,sku,msku,vendorid,lower(regexp_replace(btrim(name),'[[:space:]]+',' ','g')) AS normalized FROM holiday_catalog WHERE lower(regexp_replace(btrim(name),'[[:space:]]+',' ','g'))=ANY($1::text[])",[names]);
+   const byName=new Map();for(const c of q.rows){if(!byName.has(c.normalized))byName.set(c.normalized,[]);byName.get(c.normalized).push(c);}
+   return json(res,200,{matches:input.items.map(x=>resolveExportMatch(byName.get(norm(x.name))||[],x.sku))});
   }
   if(url.pathname==='/api/catalog/search'&&req.method==='GET'){
    const q=String(url.searchParams.get('q')||'').trim().toLowerCase();
@@ -424,7 +450,7 @@ http.createServer((req,res)=>{
   if(path==='/catalog-admin'&&req.method==='GET'){if(!valid(req)){res.writeHead(303,{Location:'/'});res.end();return;}res.end(catalogAdmin);return;}
   if(path==='/api/edits'){void edits(req,res);return;}
   if(req.method==='GET' && path==='/'){
-    res.end(valid(req)?renderedPage:login());return;
+    res.end(valid(req)?exportPage:login());return;
   }
   res.statusCode=404;res.end('Not found');
 }).listen(process.env.PORT||10000,'0.0.0.0');
