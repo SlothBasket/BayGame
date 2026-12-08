@@ -665,9 +665,9 @@ window.FFO_IMAGES = {
     "match": "individual product search; source model or model/color family photo"
   },
   "Tibor Everglades  Frost Black": {
-    "url": "https://www.gorgeflyshop.com/store/pc/catalog/tibor-everglades-frost-black-fly-reel_1030_detail.jpg",
-    "source": "https://www.gorgeflyshop.com/store/pc/Tibor-Everglades-Fly-Reel-Frost-Black-Free-Fly-Line-In-Stock-p20002.htm",
-    "match": "individual product search; source model or model/color family photo"
+    "url": "https://www.madriveroutfitters.com/images/PRODUCT/large/12580_1_.jpg",
+    "source": "https://www.madriveroutfitters.com/p-12580-tibor-everglades-fly-reel.aspx",
+    "match": "individual product search"
   },
   "Danco 7.5\" Admiral Tournament Series Pliers   Rasta": {
     "url": "https://chaosfishing.com/cdn/shop/files/PA75LS-RC-T_Rasta.png?v=1723569908&width=1214",
@@ -889,9 +889,9 @@ window.FFO_IMAGES = {
     "match": "individual product search; matching model and color, shared size photo if applicable"
   },
   "Nautilus GTR Fly Reel Silver 8/9": {
-    "url": "https://www.madriveroutfitters.com/images/PRODUCT/large/20490_2_.jpg",
-    "source": "https://www.madriveroutfitters.com/p-20490-nautilus-gtr-89-fly-reel.aspx",
-    "match": "individual product search; matching model and color, shared size photo if applicable"
+    "url": "https://www.flyfishing.co.za/cdn/shop/files/20490_1.jpg?v=1774687397&width=800",
+    "source": "https://www.flyfishing.co.za/products/nautilus-gtr-fly-reel",
+    "match": "individual product search"
   },
   "Boone Just Rigs Bag Large Blue": {
     "url": "https://cdn.shopify.com/s/files/1/0065/8427/0938/files/Boone-Just-Rigs-Bag-00012_ao9unu.jpg?v=1793824298",
@@ -997,5 +997,15 @@ window.FFO_IMAGES = {
     "url": "https://www.purefishing.com/cdn/shop/files/SpiderWire_DuraBraid_HiVisYellow_Economy_alt1.jpg?v=1776319655&width=1920",
     "source": "https://www.purefishing.com/products/durabraid",
     "match": "same model and color, per-yard line"
+  },
+  "PowerPro Super Slick V2 50Lb $/yd Moss Green Single": {
+    "url": "https://discounttackle.com/cdn/shop/files/42932439547992.jpg?v=1749230179",
+    "source": "https://discounttackle.com/products/power-pro-super8slick-v2-moss-green-braided-line-3000-yard-bulk-spool",
+    "match": "individual product search"
+  },
+  "Penn Fierce III 4000 Combo FRCIII4000701M": {
+    "url": "https://i5.walmartimages.com/asr/ec635697-1296-4b56-ba13-632071546ca4.e66f4635fdb3f24f21086a51cbe628c9.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768",
+    "source": "https://www.walmart.com/ip/PENN-7-Fierce-III-Spinning-Combo-One-Piece-Rod-Size-4000-Reel/818081964",
+    "match": "individual product search"
   }
 };
