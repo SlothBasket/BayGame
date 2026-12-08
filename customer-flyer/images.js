@@ -1,4 +1,4 @@
-// Manufacturer-first images, supplemented by exact UPC/SKU matches from FFO's own product catalog.
+// Manufacturer and retailer product photography; source links retained.
 window.FFO_IMAGES = {
   "Ohero Trident J-Circle Wide Gap 1/0 Pro Pack": {
     "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
@@ -616,5 +616,130 @@ window.FFO_IMAGES = {
     "source": "https://www.rapala.com/us_en/saltwater-skitter-walk?childSku=us-SSW11MU",
     "match": "manufacturer selected SKU",
     "catalogTitle": "Rapala Saltwater Skitter Walk 11 Mullet"
+  },
+  "Penn Battle III 2500 LE Spinning Combo 7' 1pc Medium Light": {
+    "url": "https://i5.walmartimages.com/seo/PENN-7-Battle-III-LE-Spinning-Combo-Reel-Size-2500_fdf4bb84-cd32-4a9d-b7e0-d834324d14bf.8ee51c5ba0682a9f9bbb91d97b825e00.jpeg",
+    "source": "https://www.walmart.com/ip/548695029",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Penn Battle III 5000 LE Spinning Combo 7' 1pc Medium Heavy": {
+    "url": "https://i5.walmartimages.com/seo/PENN-7-Battle-III-LE-Spinning-Combo-Reel-Size-5000_dfbd487c-5181-491f-b6e4-75e153165fb8.32e37b9af46cc4fd21e3581e0cb281f8.png",
+    "source": "https://www.walmart.com/ip/112958698",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Penn Battle III 3000 Spinning Combo 7' 1pc Medium Light": {
+    "url": "https://blakelyfeed.com/cdn/shop/products/Penn_Battle_III_3000_Spinning_Combo_2020_alt3_800x.png?v=1657141147",
+    "source": "https://blakelyfeed.com/products/penn-battle-3-3000-9792",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Penn Spinfisher VII 3500 7' Medium Light Spinning Combo": {
+    "url": "https://www.meltontackle.com/media/catalog/product/cache/d14ab4ac63fbb1089acdb980c4d7b2df/p/e/penn-spinfisher-vii-ssvii3500701ml-spinning-rod-and_reel-combo-v2.jpg",
+    "source": "https://www.meltontackle.com/penn-spinfisher-vii-combo-ssvii3500701ml.html",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "PENN Carnage III Inshore Spinning Rod 7'0\" Medium 10-17lb": {
+    "url": "https://www.meltontackle.com/media/catalog/product/cache/455bc35dddf0346f1f37e92f0806125d/p/e/penn-carnage-iii-inshore-spinning-rod-sections-512163.jpg",
+    "source": "https://www.meltontackle.com/penn-carnage-iii-inshore-spinning-rod-7-cariniii1017s70.html",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Penn Wrath II 3000 7' 2pc Medium Light Spinning Combo": {
+    "url": "https://academy.scene7.com/is/image/academy/21203210",
+    "source": "https://www.academy.com/p/penn-wrath-ii-spinning-combo-3000-fishing-rod-and-reel-combo",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Accurate 7\" Piranha Extra Lite Pliers Black": {
+    "url": "https://cdn11.bigcommerce.com/s-palssl390t/images/stencil/1280x1280/products/146608/241768/accurate-apxl-7-blk-piranha-extra-lite-plier__11042.1697350286.jpg?c=1",
+    "source": "https://www.tackledirect.com/accurate-apxl-7-blk-piranha-extra-lite-plier.html",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Frabill 14211 Dual Output 110 Volt Aerator 50 Gallons": {
+    "url": "https://www.frabill.com/cdn/shop/files/Frabill_14211_alt1.jpg?v=1707922071&width=1920",
+    "source": "https://www.frabill.com/products/aqua-life-dual-output-aerator",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Grundens Weather Watch Bib Glacier Blue XL": {
+    "url": "https://fishermans-marine.com/cdn/shop/products/weather_watch_bib_blue_front.jpg?v=1702412912",
+    "source": "https://fishermans-marine.com/products/grundens-weather-watch-sport-fishing-bib-trousers",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Tibor Everglades  Frost Black": {
+    "url": "https://www.gorgeflyshop.com/store/pc/catalog/tibor-everglades-frost-black-fly-reel_1030_detail.jpg",
+    "source": "https://www.gorgeflyshop.com/store/pc/Tibor-Everglades-Fly-Reel-Frost-Black-Free-Fly-Line-In-Stock-p20002.htm",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Danco 7.5\" Admiral Tournament Series Pliers   Rasta": {
+    "url": "https://chaosfishing.com/cdn/shop/files/PA75LS-RC-T_Rasta.png?v=1723569908&width=1214",
+    "source": "https://chaosfishing.com/products/danco-admiral-7-5-aluminum-pliers-with-sheath",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Gamakatsu Super Heavy Cover Worm Hook with Wire Keeper Size 4/0 4/Pk": {
+    "url": "https://fishermenssource.com/cdn/shop/files/61uhpskolsl._ac_sl1500.jpg?v=1762456951&width=1405",
+    "source": "https://fishermenssource.com/products/gamakatsu-310414-super-heavy-cover-worm-hook-with-wire-keeper-4-0-4pk",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Gamakatsu G-Finesse Weedless Wacky Hook 1": {
+    "url": "https://gamakatsu.de/cdn/shop/files/Collection_Images_Gamakatsu_Treble_0013_1-0-1740_002_640x.jpg?v=1740555037",
+    "source": "https://gamakatsu.de/products/g-finesse-weedless-wacky",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Bait Buster Ballyhoo 1/2\" sq. 6' 1.5 Lb/Ft Green": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/40306831/900x900x3/image.jpg",
+    "source": "https://www.flfishingoutfitters.com/bait-buster-ballyhoo.html",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Bait Buster Ballyhoo 1/2\" sq. 8' 1.5 Lb/Ft Green": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/40306831/900x900x3/image.jpg",
+    "source": "https://www.flfishingoutfitters.com/bait-buster-ballyhoo.html",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Bait Buster Glass Minnow 3/16\" sq. 9' 1.5 Lb/Ft White": {
+    "url": "https://www.leefishersports.com/cdn/shop/products/WhiteBaitBuster_2.jpg?v=1641481659",
+    "source": "https://www.leefishersports.com/products/bait-buster-series-glass-minnow-cast-net",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Jack Cast Net 3/8\" sq. 4.5' 0.75 Lb/ft White": {
+    "url": "https://www.leefishersports.com/cdn/shop/files/Jack_cast_net_in_and_out_of_the_bucket.jpg?v=1768933782",
+    "source": "https://www.leefishersports.com/products/jack-series-bait-cast-net",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Jack Cast Net 3/8\" sq. 5' 0.75 Lb/ft White": {
+    "url": "https://www.leefishersports.com/cdn/shop/files/Jack_cast_net_in_and_out_of_the_bucket.jpg?v=1768933782",
+    "source": "https://www.leefishersports.com/products/jack-series-bait-cast-net",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Ohero Platinum Series Spinning Rod 7'6\" Heavy": {
+    "url": "https://www.leefisherfishing.com/cdn/shop/products/platinumrod3.jpg?v=1446671706",
+    "source": "https://www.leefisherfishing.com/products/platinum-series-rods",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Ohero Gold Series Spinning Rod 7'6\" Heavy": {
+    "url": "https://b2b.leefisherintl.com/cdn/shop/products/gold-rod-spinning_1024x1024.jpeg?v=1571272904",
+    "source": "https://b2b.leefisherintl.com/products/ohero-gold-series-inshore-spinning-casting-rods",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Ohero Gold Series Spinning Rod 7'6\" Medium": {
+    "url": "https://b2b.leefisherintl.com/cdn/shop/products/gold-rod-spinning_1024x1024.jpeg?v=1571272904",
+    "source": "https://b2b.leefisherintl.com/products/ohero-gold-series-inshore-spinning-casting-rods",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Ohero Gold Series Spinning Rod 7'6\" Medium Light": {
+    "url": "https://b2b.leefisherintl.com/cdn/shop/products/gold-rod-spinning_1024x1024.jpeg?v=1571272904",
+    "source": "https://b2b.leefisherintl.com/products/ohero-gold-series-inshore-spinning-casting-rods",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Daiwa J-Braid x8 Grand 8 Strand Braid 10Lb $/yd Chartreuse Single": {
+    "url": "https://reeldealbaitandtackle.com/cdn/shop/files/daiwa-j-braid-x8-grand-braided-line-chartreuse.jpg?v=1716670986&width=1946",
+    "source": "https://reeldealbaitandtackle.com/products/daiwa-j-braid-x8-bulk-spool-3000yds",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Daiwa J-Braid x8 Grand 8 Strand Braid 15Lb $/yd Chartreuse Single": {
+    "url": "https://reeldealbaitandtackle.com/cdn/shop/files/daiwa-j-braid-x8-grand-braided-line-chartreuse.jpg?v=1716670986&width=1946",
+    "source": "https://reeldealbaitandtackle.com/products/daiwa-j-braid-x8-bulk-spool-3000yds",
+    "match": "individual product search; source model or model/color family photo"
+  },
+  "Daiwa J-Braid x8 Grand 8 Strand Braid 30Lb $/yd Chartreuse Single": {
+    "url": "https://reeldealbaitandtackle.com/cdn/shop/files/daiwa-j-braid-x8-grand-braided-line-chartreuse.jpg?v=1716670986&width=1946",
+    "source": "https://reeldealbaitandtackle.com/products/daiwa-j-braid-x8-bulk-spool-3000yds",
+    "match": "individual product search; source model or model/color family photo"
   }
 };
