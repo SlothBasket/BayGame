@@ -1,0 +1,15 @@
+name: One-time flyer catalog matching
+on:
+  push:
+    branches: [ffo-customer-flyer]
+    paths: ['.github/workflows/flyer-catalog-once.yml']
+permissions:
+  contents: read
+jobs:
+  match:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Match exact product variants
+        run: python3 flyer-tools/match_catalogs.py
