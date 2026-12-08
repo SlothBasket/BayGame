@@ -1,4 +1,4 @@
-// Customer-facing snapshot of approved offers; no internal fields.
+// Customer-facing offer snapshot.
 window.FFO_OFFERS = [
   {
     "store": "Tampa",
@@ -196,7 +196,10 @@ window.FFO_OFFERS = [
     "name": "Rapala DT (Dives-To) Series Crankbait 2-1/4\"(DT10) Shad",
     "regular": 10.99,
     "sale": 7.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Rapala DT (Dives-To) Crankbait 2-1/4\"(DT10)",
+    "color": "Shad",
+    "size": ""
   },
   {
     "store": "Tampa",
@@ -232,7 +235,10 @@ window.FFO_OFFERS = [
     "name": "Rapala DT (Dives-To) Series Crankbait 2-1/4\"(DT10) Hot Mustard",
     "regular": 10.99,
     "sale": 7.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Rapala DT (Dives-To) Crankbait 2-1/4\"(DT10)",
+    "color": "Hot Mustard",
+    "size": ""
   },
   {
     "store": "Tampa",
@@ -250,7 +256,10 @@ window.FFO_OFFERS = [
     "name": "Rapala DT (Dives-To) Series Crankbait 2-1/4\"(DT10) Smash",
     "regular": 11.99,
     "sale": 7.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Rapala DT (Dives-To) Crankbait 2-1/4\"(DT10)",
+    "color": "Smash",
+    "size": ""
   },
   {
     "store": "Tampa",
@@ -277,7 +286,10 @@ window.FFO_OFFERS = [
     "name": "Rapala DT (Dives-To) Series Crankbait 2-3/4\"(DT16) Hot Mustard",
     "regular": 10.99,
     "sale": 7.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Rapala DT (Dives-To) Crankbait 2-3/4\"(DT16)",
+    "color": "Hot Mustard",
+    "size": ""
   },
   {
     "store": "Tampa",
@@ -286,7 +298,10 @@ window.FFO_OFFERS = [
     "name": "Rapala DT (Dives-To) Series Crankbait 2-3/4\"(DT16) Silver",
     "regular": 10.99,
     "sale": 7.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Rapala DT (Dives-To) Crankbait 2-3/4\"(DT16)",
+    "color": "Silver",
+    "size": ""
   },
   {
     "store": "Tampa",
@@ -313,7 +328,10 @@ window.FFO_OFFERS = [
     "name": "Rapala DT (Dives-To) Series Crankbait 2-3/4\"(DT16) Shad",
     "regular": 10.99,
     "sale": 7.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Rapala DT (Dives-To) Crankbait 2-3/4\"(DT16)",
+    "color": "Shad",
+    "size": ""
   },
   {
     "store": "Tampa",
@@ -367,7 +385,10 @@ window.FFO_OFFERS = [
     "name": "Daiwa J-Braid x8 Grand 8 Strand Braid 30Lb $/yd Chartreuse Single",
     "regular": 0.12,
     "sale": 0.07,
-    "unit": "yd"
+    "unit": "yd",
+    "group": "Daiwa J-Braid x8 Grand · by the yard",
+    "color": "Chartreuse",
+    "size": "30Lb"
   },
   {
     "store": "Tampa",
@@ -376,7 +397,10 @@ window.FFO_OFFERS = [
     "name": "Daiwa J-Braid x8 Grand 8 Strand Braid 10Lb $/yd Chartreuse Single",
     "regular": 0.12,
     "sale": 0.07,
-    "unit": "yd"
+    "unit": "yd",
+    "group": "Daiwa J-Braid x8 Grand · by the yard",
+    "color": "Chartreuse",
+    "size": "10Lb"
   },
   {
     "store": "Tampa",
@@ -385,7 +409,10 @@ window.FFO_OFFERS = [
     "name": "Daiwa J-Braid x8 Grand 8 Strand Braid 15Lb $/yd Chartreuse Single",
     "regular": 0.12,
     "sale": 0.07,
-    "unit": "yd"
+    "unit": "yd",
+    "group": "Daiwa J-Braid x8 Grand · by the yard",
+    "color": "Chartreuse",
+    "size": "15Lb"
   },
   {
     "store": "Tampa",
@@ -412,7 +439,10 @@ window.FFO_OFFERS = [
     "name": "Lee Fisher Sports Sea Slayer Hyper Tough Monofilament 20Lb $/yd Clear single",
     "regular": 0.05,
     "sale": 0.02,
-    "unit": "yd"
+    "unit": "yd",
+    "group": "Lee Fisher Sports Sea Slayer Hyper Tough Mono · by the yard",
+    "color": "Clear",
+    "size": "20Lb"
   },
   {
     "store": "Tampa",
@@ -430,7 +460,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Tourney Jacket Skyrocket/Grey Mist M",
     "regular": 149.99,
     "sale": 99.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Tourney Jacket",
+    "color": "Skyrocket/Grey Mist",
+    "size": "M"
   },
   {
     "store": "Tampa",
@@ -439,7 +472,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots White Squall M9",
     "regular": 114.99,
     "sale": 74.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "White Squall",
+    "size": "M9"
   },
   {
     "store": "Tampa",
@@ -448,7 +484,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Tourney Jacket Coastal Blue M",
     "regular": 149.99,
     "sale": 89.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Tourney Jacket",
+    "color": "Coastal Blue",
+    "size": "M"
   },
   {
     "store": "Tampa",
@@ -457,7 +496,10 @@ window.FFO_OFFERS = [
     "name": "Engel Dry Box & Cooler 13Qt Grassland",
     "regular": 79.99,
     "sale": 54.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Engel Dry Box & Cooler 13Qt",
+    "color": "Grassland",
+    "size": ""
   },
   {
     "store": "Tampa",
@@ -466,7 +508,10 @@ window.FFO_OFFERS = [
     "name": "Engel Dry Box & Cooler 13Qt Radiant Red",
     "regular": 79.99,
     "sale": 54.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Engel Dry Box & Cooler 13Qt",
+    "color": "Radiant Red",
+    "size": ""
   },
   {
     "store": "Tampa",
@@ -475,7 +520,10 @@ window.FFO_OFFERS = [
     "name": "Engel Dry Box & Cooler 13Qt Yellow",
     "regular": 79.99,
     "sale": 54.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Engel Dry Box & Cooler 13Qt",
+    "color": "Yellow",
+    "size": ""
   },
   {
     "store": "Tampa",
@@ -484,7 +532,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots High Fives Camo M13",
     "regular": 124.99,
     "sale": 74.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "High Fives Camo",
+    "size": "M13"
   },
   {
     "store": "Tampa",
@@ -493,7 +544,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots High Fives Camo M12",
     "regular": 124.99,
     "sale": 74.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "High Fives Camo",
+    "size": "M12"
   },
   {
     "store": "Tampa",
@@ -511,7 +565,10 @@ window.FFO_OFFERS = [
     "name": "Engel Dry Box & Cooler 13Qt Hi-Vis Orange",
     "regular": 79.99,
     "sale": 54.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Engel Dry Box & Cooler 13Qt",
+    "color": "Hi-Vis Orange",
+    "size": ""
   },
   {
     "store": "Tampa",
@@ -520,7 +577,10 @@ window.FFO_OFFERS = [
     "name": "Engel Dry Box & Cooler 7Qt Sea Foam",
     "regular": 69.99,
     "sale": 44.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Engel Dry Box & Cooler 7Qt",
+    "color": "Sea Foam",
+    "size": ""
   },
   {
     "store": "St. Pete",
@@ -529,7 +589,10 @@ window.FFO_OFFERS = [
     "name": "Lamson Litespeed M Fly Reel Ultramarine 8",
     "regular": 699.99,
     "sale": 479.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lamson Litespeed M Fly Reel · 8",
+    "color": "Ultramarine",
+    "size": ""
   },
   {
     "store": "St. Pete",
@@ -547,7 +610,10 @@ window.FFO_OFFERS = [
     "name": "Lamson Litespeed M Fly Reel Riviera 8",
     "regular": 699.99,
     "sale": 479.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lamson Litespeed M Fly Reel · 8",
+    "color": "Riviera",
+    "size": ""
   },
   {
     "store": "St. Pete",
@@ -862,7 +928,10 @@ window.FFO_OFFERS = [
     "name": "PowerPro Super Slick V2 50Lb $/yd Moss Green Single",
     "regular": 0.23,
     "sale": 0.13,
-    "unit": "yd"
+    "unit": "yd",
+    "group": "PowerPro Super Slick V2 · by the yard",
+    "color": "Moss Green",
+    "size": "50Lb"
   },
   {
     "store": "St. Pete",
@@ -871,7 +940,10 @@ window.FFO_OFFERS = [
     "name": "PowerPro Super Slick V2 80Lb $/yd Moss Green Single",
     "regular": 0.27,
     "sale": 0.16,
-    "unit": "yd"
+    "unit": "yd",
+    "group": "PowerPro Super Slick V2 · by the yard",
+    "color": "Moss Green",
+    "size": "80Lb"
   },
   {
     "store": "St. Pete",
@@ -916,7 +988,10 @@ window.FFO_OFFERS = [
     "name": "Lee Fisher Sports Sea Slayer Hyper Tough Monofilament 20Lb $/yd Clear single",
     "regular": 0.05,
     "sale": 0.02,
-    "unit": "yd"
+    "unit": "yd",
+    "group": "Lee Fisher Sports Sea Slayer Hyper Tough Mono · by the yard",
+    "color": "Clear",
+    "size": "20Lb"
   },
   {
     "store": "St. Pete",
@@ -934,7 +1009,10 @@ window.FFO_OFFERS = [
     "name": "Lee Fisher Sports Sea Slayer Hyper Tough Monofilament 25Lb $/yd Clear Single",
     "regular": 0.05,
     "sale": 0.02,
-    "unit": "yd"
+    "unit": "yd",
+    "group": "Lee Fisher Sports Sea Slayer Hyper Tough Mono · by the yard",
+    "color": "Clear",
+    "size": "25Lb"
   },
   {
     "store": "St. Pete",
@@ -952,7 +1030,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Tourney Jacket White XL",
     "regular": 149.99,
     "sale": 99.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Tourney Jacket",
+    "color": "White",
+    "size": "XL"
   },
   {
     "store": "St. Pete",
@@ -961,7 +1042,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots White Squall M11",
     "regular": 114.99,
     "sale": 74.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "White Squall",
+    "size": "M11"
   },
   {
     "store": "St. Pete",
@@ -979,7 +1063,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots Monument Grey M10",
     "regular": 114.99,
     "sale": 74.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "Monument Grey",
+    "size": "M10"
   },
   {
     "store": "St. Pete",
@@ -1006,7 +1093,10 @@ window.FFO_OFFERS = [
     "name": "Lee Fisher Sports Hip Wader Boot 12",
     "regular": 69.99,
     "sale": 39.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lee Fisher Sports Hip Wader Boot",
+    "color": "",
+    "size": "12"
   },
   {
     "store": "St. Pete",
@@ -1015,7 +1105,10 @@ window.FFO_OFFERS = [
     "name": "Lee Fisher Sports Hip Wader Boot 10",
     "regular": 69.99,
     "sale": 39.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lee Fisher Sports Hip Wader Boot",
+    "color": "",
+    "size": "10"
   },
   {
     "store": "St. Pete",
@@ -1024,7 +1117,10 @@ window.FFO_OFFERS = [
     "name": "Lee Fisher Sports Hip Wader Boot 9",
     "regular": 69.99,
     "sale": 39.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lee Fisher Sports Hip Wader Boot",
+    "color": "",
+    "size": "9"
   },
   {
     "store": "Lakeland",
@@ -1078,7 +1174,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Short Handle Rubber Landing Net 13.5\" X 11.8\" 8.4\" Black",
     "regular": 38.99,
     "sale": 24.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Short Handle Rubber Landing Net 13.5\" X 11.8\" 8.4\"",
+    "color": "Black",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1087,7 +1186,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Short Handle Rubber Landing Net 13.5\" X 11.8\" 8.4\" White",
     "regular": 38.99,
     "sale": 24.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Short Handle Rubber Landing Net 13.5\" X 11.8\" 8.4\"",
+    "color": "White",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1132,7 +1234,10 @@ window.FFO_OFFERS = [
     "name": "Jackall Driftfry Fish Bait 5.2\" Sweet Wakasagi",
     "regular": 15.99,
     "sale": 8.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jackall Driftfry Fish Bait 5.2\"",
+    "color": "Sweet Wakasagi",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1150,7 +1255,10 @@ window.FFO_OFFERS = [
     "name": "Jackall Driftfry Fish Bait 4\" Flashing Wakasagi",
     "regular": 15.99,
     "sale": 8.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jackall Driftfry Fish Bait 4\"",
+    "color": "Flashing Wakasagi",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1159,7 +1267,10 @@ window.FFO_OFFERS = [
     "name": "Jackall Driftfry Fish Bait 5.2\" Dark Thunder Clear Silver",
     "regular": 15.99,
     "sale": 8.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jackall Driftfry Fish Bait 5.2\"",
+    "color": "Dark Thunder Clear Silver",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1168,7 +1279,10 @@ window.FFO_OFFERS = [
     "name": "Jackall, JRIS007-CHBP, Riser Bait 007R, 8.2 g, 70mm, Sinking, Chartreuse Black Pearl",
     "regular": 20.99,
     "sale": 14.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jackall Riser Bait 007R · 70mm · 8.2g · Sinking",
+    "color": "Chartreuse Black Pearl",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1195,7 +1309,10 @@ window.FFO_OFFERS = [
     "name": "Jackall Driftfry Fish Bait 4\" Flashing Bait",
     "regular": 15.99,
     "sale": 8.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jackall Driftfry Fish Bait 4\"",
+    "color": "Flashing Bait",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1204,7 +1321,10 @@ window.FFO_OFFERS = [
     "name": "Jackall, JRIS007-CHR, Riser Bait 007R, 8.2 g, 70mm, Sinking, RT Chrome",
     "regular": 20.99,
     "sale": 14.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jackall Riser Bait 007R · 70mm · 8.2g · Sinking",
+    "color": "RT Chrome",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1222,7 +1342,10 @@ window.FFO_OFFERS = [
     "name": "Jackall Rerange 95 HL Silver Shad 95mm",
     "regular": 20.99,
     "sale": 14.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jackall Rerange 95 · 95mm",
+    "color": "HL Silver Shad",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1231,7 +1354,10 @@ window.FFO_OFFERS = [
     "name": "Jackall Rerange 95 Ghost Wakasagi 95mm",
     "regular": 20.99,
     "sale": 14.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jackall Rerange 95 · 95mm",
+    "color": "Ghost Wakasagi",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1240,7 +1366,10 @@ window.FFO_OFFERS = [
     "name": "Jackall Rerange 95 Blue Pearl Shad 95mm",
     "regular": 20.99,
     "sale": 14.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jackall Rerange 95 · 95mm",
+    "color": "Blue Pearl Shad",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1249,7 +1378,10 @@ window.FFO_OFFERS = [
     "name": "Jackall Rerange 95 Secret Shad II 95mm",
     "regular": 20.99,
     "sale": 14.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jackall Rerange 95 · 95mm",
+    "color": "Secret Shad II",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1258,7 +1390,10 @@ window.FFO_OFFERS = [
     "name": "Jackall Rerange 95 RT Hollow Minnow 95mm",
     "regular": 20.99,
     "sale": 14.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jackall Rerange 95 · 95mm",
+    "color": "RT Hollow Minnow",
+    "size": ""
   },
   {
     "store": "Lakeland",
@@ -1285,7 +1420,10 @@ window.FFO_OFFERS = [
     "name": "SpiderWire DURA Braid 50Lb $/yd Hi-Vis Yellow Single",
     "regular": 0.16,
     "sale": 0.09,
-    "unit": "yd"
+    "unit": "yd",
+    "group": "SpiderWire DURA Braid · by the yard",
+    "color": "Hi-Vis Yellow",
+    "size": "50Lb"
   },
   {
     "store": "Lakeland",
@@ -1294,7 +1432,10 @@ window.FFO_OFFERS = [
     "name": "SpiderWire DURA Braid 65Lb $/yd Hi-Vis Yellow Single",
     "regular": 0.17,
     "sale": 0.1,
-    "unit": "yd"
+    "unit": "yd",
+    "group": "SpiderWire DURA Braid · by the yard",
+    "color": "Hi-Vis Yellow",
+    "size": "65Lb"
   },
   {
     "store": "Lakeland",
@@ -1303,7 +1444,10 @@ window.FFO_OFFERS = [
     "name": "SpiderWire DURA Braid 40Lb $/yd Moss Green Single",
     "regular": 0.15,
     "sale": 0.09,
-    "unit": "yd"
+    "unit": "yd",
+    "group": "SpiderWire DURA Braid · by the yard",
+    "color": "Moss Green",
+    "size": "40Lb"
   },
   {
     "store": "Lakeland",
@@ -1339,7 +1483,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots Black Beard M9",
     "regular": 119.99,
     "sale": 74.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "Black Beard",
+    "size": "M9"
   },
   {
     "store": "Lakeland",
@@ -1348,7 +1495,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots Black Beard M11",
     "regular": 119.99,
     "sale": 74.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "Black Beard",
+    "size": "M11"
   },
   {
     "store": "Lakeland",
@@ -1357,7 +1507,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots Black Beard M10",
     "regular": 119.99,
     "sale": 86.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "Black Beard",
+    "size": "M10"
   },
   {
     "store": "Lakeland",
@@ -1366,7 +1519,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots White Squall M10",
     "regular": 114.99,
     "sale": 74.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "White Squall",
+    "size": "M10"
   },
   {
     "store": "Lakeland",
@@ -1375,7 +1531,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots Black Beard M12",
     "regular": 119.99,
     "sale": 74.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "Black Beard",
+    "size": "M12"
   },
   {
     "store": "Lakeland",
@@ -1384,7 +1543,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots White Squall M12",
     "regular": 114.99,
     "sale": 74.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "White Squall",
+    "size": "M12"
   },
   {
     "store": "Lakeland",
@@ -1393,7 +1555,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Deck-Boss Ankle Boots White Squall M11",
     "regular": 114.99,
     "sale": 74.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Men's Deck-Boss Ankle Boots",
+    "color": "White Squall",
+    "size": "M11"
   },
   {
     "store": "Lakeland",
@@ -1402,7 +1567,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Women's Deck-Boss Ankle Boots  Gulf Blue W6",
     "regular": 109.99,
     "sale": 69.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Women's Deck-Boss Ankle Boots",
+    "color": "Gulf Blue",
+    "size": "W6"
   },
   {
     "store": "Lakeland",
@@ -1411,7 +1579,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Women's Deck-Boss Ankle Boots  Dusty Rose W10",
     "regular": 109.99,
     "sale": 69.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Women's Deck-Boss Ankle Boots",
+    "color": "Dusty Rose",
+    "size": "W10"
   },
   {
     "store": "Lakeland",
@@ -1420,7 +1591,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Women's Deck-Boss Ankle Boots  Dusty Rose W11",
     "regular": 109.99,
     "sale": 69.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Women's Deck-Boss Ankle Boots",
+    "color": "Dusty Rose",
+    "size": "W11"
   },
   {
     "store": "Lakeland",
@@ -1438,7 +1612,10 @@ window.FFO_OFFERS = [
     "name": "Grundens Men's Tourney Jacket Burnt Orange M",
     "regular": 134.99,
     "sale": 89.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Grundens Tourney Jacket",
+    "color": "Burnt Orange",
+    "size": "M"
   },
   {
     "store": "Tarpon",
@@ -1465,7 +1642,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Short Handle Rubber Landing Net 13.5\" X 11.8\" 8.4\" Black",
     "regular": 38.99,
     "sale": 24.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Short Handle Rubber Landing Net 13.5\" X 11.8\" 8.4\"",
+    "color": "Black",
+    "size": ""
   },
   {
     "store": "Tarpon",
@@ -1474,7 +1654,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Short Handle Rubber Landing Net 13.5\" X 11.8\" 8.4\" White",
     "regular": 38.99,
     "sale": 24.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Short Handle Rubber Landing Net 13.5\" X 11.8\" 8.4\"",
+    "color": "White",
+    "size": ""
   },
   {
     "store": "Tarpon",
@@ -1654,7 +1837,10 @@ window.FFO_OFFERS = [
     "name": "Lee Fisher Sports Hip Wader Boot 12",
     "regular": 69.99,
     "sale": 39.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lee Fisher Sports Hip Wader Boot",
+    "color": "",
+    "size": "12"
   },
   {
     "store": "Tarpon",
@@ -1663,7 +1849,10 @@ window.FFO_OFFERS = [
     "name": "Lee Fisher Sports Hip Wader Boot 10",
     "regular": 69.99,
     "sale": 39.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lee Fisher Sports Hip Wader Boot",
+    "color": "",
+    "size": "10"
   },
   {
     "store": "Tarpon",
@@ -1672,7 +1861,10 @@ window.FFO_OFFERS = [
     "name": "Lee Fisher Sports Hip Wader Boot 9",
     "regular": 69.99,
     "sale": 39.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lee Fisher Sports Hip Wader Boot",
+    "color": "",
+    "size": "9"
   },
   {
     "store": "Tarpon",
