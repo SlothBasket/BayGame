@@ -8,8 +8,8 @@ permissions:
 jobs:
   match:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 7
     steps:
       - uses: actions/checkout@v4
       - name: Match exact product variants - targeted second pass
-        run: python3 flyer-tools/match_additional.py
+        run: python3 flyer-tools/match_ffo.py
