@@ -892,5 +892,110 @@ window.FFO_IMAGES = {
     "url": "https://www.madriveroutfitters.com/images/PRODUCT/large/20490_2_.jpg",
     "source": "https://www.madriveroutfitters.com/p-20490-nautilus-gtr-89-fly-reel.aspx",
     "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Boone Just Rigs Bag Large Blue": {
+    "url": "https://cdn.shopify.com/s/files/1/0065/8427/0938/files/Boone-Just-Rigs-Bag-00012_ao9unu.jpg?v=1793824298",
+    "source": "https://www.captharry.com/products/boone-just-rigs-bag-large",
+    "match": "individual product page exact"
+  },
+  "Daiwa Darkwater Saltwater Conventional Rod 7'0\" M SF": {
+    "url": "https://cdn.shopify.com/s/files/1/0593/9793/1119/files/DAIWA-DARKWATER-CONVENTIONAL-ROD-DRKW70B-SF.jpg?v=1783474490",
+    "source": "https://bigdogtackle.com/products/daiwa-darkwater-conventional-rod",
+    "match": "individual product page variant"
+  },
+  "Calcutta BS1ATORT Backspray Sunglasses Tortoise/Amber 66mm Lens": {
+    "url": "https://cdn.shopify.com/s/files/1/2301/4117/files/bs1atort_268__1.jpg?v=1778565541",
+    "source": "https://fishermenssource.com/products/calcutta-backspray-polarized-sunglasses",
+    "match": "individual product page variant"
+  },
+  "Joy Fish Large Collapsible & Telescopic Landing Net 32\" x 36\" Hoop": {
+    "url": "https://cdn.shopify.com/s/files/1/0156/5920/4656/products/6_f5d9311c-f067-4fa6-b9f4-5799ad625feb.png?v=1581688041",
+    "source": "https://www.leefishersports.com/products/joy-fish-large-telescoping-folding-landing-net-32x36",
+    "match": "individual product page exact"
+  },
+  "Nomad Design Panderra X8 Braid 100Lb $/yd Multicolor Single": {
+    "url": "https://cdn.shopify.com/s/files/1/0012/7247/9801/products/PD20-2000.jpg?v=1660181802",
+    "source": "https://www.nomadtackle.com/products/panderra-multicolour-x8-braid-2000yds",
+    "match": "individual product page variant"
+  },
+  "Rapala Skitter V 13 Ghost Clear": {
+    "url": "https://cdn.shopify.com/s/files/1/0021/6504/7351/products/ghostclear.jpg?v=1636156533",
+    "source": "https://discounttackle.com/products/rapala-skitter-v-5-1-4-inch-topwater-walker",
+    "match": "individual product page variant"
+  },
+  "Shimano Expride B Casting Rod 6'10\" Medium": {
+    "url": "https://www.sportsmans.com/medias/shimano-expride-b-casting-rod-6ft-10in-medium-moderate-fast-1pc-1741185-1.jpg?context=bWFzdGVyfGltYWdlc3wyMjQ3OXxpbWFnZS9qcGVnfGFEVTBMMmd4T1M4eE1EUTRPRE14TkRRNU5UQXdOaTh4TnpReE1UZzFMVEZmWW1GelpTMWpiMjUyWlhKemFXOXVSbTl5YldGMFh6RXlNREF0WTI5dWRtVnljMmx2YmtadmNtMWhkQXxiNWZjMmE3YjE0NDU4Y2M1Yjg3ZjQ4OGUxMjMyYWUxMDZkOWU0MDRjMzk0NmJmZTZlNzZjMTk4NWNlODAxMDgw",
+    "source": "https://www.sportsmans.com/fishing-gear-supplies/casting-rods/shimano-expride-b-casting-rod/p/1741185",
+    "match": "individual product page exact"
+  },
+  "Temple Fork Outfitters Mangrove Coast Fly Rod 9' 11wt 4pc": {
+    "url": "https://www.sportsmans.com/medias/temple-fork-outfitters-mangrove-coast-fly-fishing-rod-9ft-11wt-4pc-1733086-1.jpg?context=bWFzdGVyfGltYWdlc3wzMjk5NnxpbWFnZS9qcGVnfGFEZGxMMmd4T1M4eE1qSXdPRGM0TnpBNU5UVTRNaTh4TWpBd0xXTnZiblpsY25OcGIyNUdiM0p0WVhSZlltRnpaUzFqYjI1MlpYSnphVzl1Um05eWJXRjBYM050ZHkweE56TXpNRGcyTFRFdWFuQm58ZGE4MmYwOGVmMDE0MjQ3YzI2MWMxMGI3NGVlOWYyYzk3Zjc5ZWIzMjc2MjA4NjUzYjViYzFjNzA5ZDIxNGQ2Mw",
+    "source": "https://www.sportsmans.com/fishing-gear-supplies/fly-rods/temple-fork-outfitter-mangrove-coast-fly-fishing-rod/p/1733086",
+    "match": "individual product page exact"
+  },
+  "Temple Fork outfitters 7 wt. 9'0\" 4 Pc Legacy Fly Rod/Case": {
+    "url": "https://cdn11.bigcommerce.com/s-5020eou/products/2992/images/13408/TFO2__25897.1725040389.400.300.jpg?c=2",
+    "source": "https://riverbum.com/tfo-lk-legacy/",
+    "match": "individual product page family"
+  },
+  "Z-Man HerculeZ Sexy Mullet 5\"": {
+    "url": "https://www.sportsmans.com/medias/z-man-herculez-swimbait-5in-sexy-mullet-1719831-1.jpg?context=bWFzdGVyfGltYWdlc3w0MTY4NHxpbWFnZS9qcGVnfGFEbGpMMmcyTnk4eE1UUXdOVEExT0Rnd01UWTVOQzh4TWpBd0xXTnZiblpsY25OcGIyNUdiM0p0WVhSZlltRnpaUzFqYjI1MlpYSnphVzl1Um05eWJXRjBYM050ZHkweE56RTVPRE14TFRFdWFuQm58MTg0ODljMDllNTliMDA2ZjA4MTg1MjMwOTZkNGY5NjQ2Y2ZlNDA3YTE2Y2M0ZmUzY2U0YjRlYTVjMWEyY2I2OQ",
+    "source": "https://www.sportsmans.com/fishing-gear-supplies/lures-bait/soft-baits/z-man-herculez-rigged-soft-swimbait/p/1719831",
+    "match": "individual product page exact"
+  },
+  "Tsunami Carbon Shield II Spinning Rod 7'0\" Medium 10-20 lb": {
+    "url": "https://fishermenssource.com/cdn/shop/files/tscshdii701m__1.jpg?v=1777942666",
+    "source": "https://fishermenssource.com/products/tsunami-carbon-shield-ii-spinning-rods",
+    "match": "individual product page family"
+  },
+  "Tsunami Carbon Shield II Spinning Rod 7'0\" Medium-Heavy 10-30 lb": {
+    "url": "https://fishermenssource.com/cdn/shop/files/tscshdii701m__1.jpg?v=1777942666",
+    "source": "https://fishermenssource.com/products/tsunami-carbon-shield-ii-spinning-rods",
+    "match": "individual product page family"
+  },
+  "Tsunami Carbon Shield II Spinning Rod 7'6\" Medium 10-20 lb": {
+    "url": "https://fishermenssource.com/cdn/shop/files/tscshdii701m__1.jpg?v=1777942666",
+    "source": "https://fishermenssource.com/products/tsunami-carbon-shield-ii-spinning-rods",
+    "match": "individual product page family"
+  },
+  "Boone Insulated Cooler Kill Bag  Extra Large": {
+    "url": "https://cdn11.bigcommerce.com/s-palssl390t/images/stencil/800w/products/18045/29641/boone-00015-monster-fish-bag-x-large__85476.1696832981.1280.1280.jpg",
+    "source": "https://www.tackledirect.com/boone-monster-fish-bags.html",
+    "match": "exact model 00015"
+  },
+  "Joy Fish Royal Boots PVC 6": {
+    "url": "https://www.leefishersports.com/cdn/shop/products/royal-apparel-5-royal-brand-commercial-grade-pvc-boots-28442504921191.jpg?v=1706297734",
+    "source": "https://www.leefishersports.com/products/royal-commercial-fish-boots",
+    "match": "manufacturer assigns photo to size 6"
+  },
+  "Daiwa J-Braid x4 4 Strand Braid 30Lb $/yd Island Blue Single": {
+    "url": "https://cdn.shoplightspeed.com/shops/648839/files/58803030/1500x4000x3/daiwa-daiwa-j-braid-x4-3000yd-spool-braided-line.jpg",
+    "source": "https://www.fin-atics.com/daiwa-j-braid-x4-3000yd-spool-braided-line.html",
+    "match": "same model and color bulk line"
+  },
+  "Ohero Capt. Mel Signature 7'6\" MH Spinning Rod": {
+    "url": "https://www.leefisherfishing.com/cdn/shop/files/captmel-sectional_grande.png?v=1715271091",
+    "source": "https://www.leefisherfishing.com/products/capt-mel-signature-rods",
+    "match": "manufacturer model family"
+  },
+  "Ohero Capt. Mel Signature Spinning Rod 7'0\" Medium Light": {
+    "url": "https://www.leefisherfishing.com/cdn/shop/files/captmel-sectional_grande.png?v=1715271091",
+    "source": "https://www.leefisherfishing.com/products/capt-mel-signature-rods",
+    "match": "manufacturer model family"
+  },
+  "SpiderWire DURA Braid 40Lb $/yd Moss Green Single": {
+    "url": "https://www.spiderwire.com/cdn/shop/files/SpiderWireDURABRAID_BulkSmall_MossGreen_alt1.jpg?v=1718740921&width=600",
+    "source": "https://www.spiderwire.com/collections/fishing-line",
+    "match": "same model and color, per-yard line"
+  },
+  "SpiderWire DURA Braid 50Lb $/yd Hi-Vis Yellow Single": {
+    "url": "https://www.purefishing.com/cdn/shop/files/SpiderWire_DuraBraid_HiVisYellow_Economy_alt1.jpg?v=1776319655&width=1920",
+    "source": "https://www.purefishing.com/products/durabraid",
+    "match": "same model and color, per-yard line"
+  },
+  "SpiderWire DURA Braid 65Lb $/yd Hi-Vis Yellow Single": {
+    "url": "https://www.purefishing.com/cdn/shop/files/SpiderWire_DuraBraid_HiVisYellow_Economy_alt1.jpg?v=1776319655&width=1920",
+    "source": "https://www.purefishing.com/products/durabraid",
+    "match": "same model and color, per-yard line"
   }
 };
