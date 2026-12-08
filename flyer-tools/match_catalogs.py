@@ -5,6 +5,9 @@ data=json.loads((ROOT/'variant-identifiers.json').read_text())
 entries=data['entries']
 assert hashlib.sha256('\n'.join(e['name'] for e in entries).encode()).hexdigest()==data['nameHash'], 'Names do not align with source CSV'
 sources=[
+ ('https://hatchoutdoors.com',('Hatch',)),
+ ('https://mayflyoutdoors.com/collections/ross-reels',('Ross',)),
+ ('https://mudhole.com',('Fitzgerald',)),
  ('https://www.ohero.com', ('Ohero',)),
  ('https://www.leefishersports.com', ('Ohero','Joy Fish','Bait Buster','Jack Cast','Lee Fisher')),
  ('https://engelcoolers.com',('Engel',)),
