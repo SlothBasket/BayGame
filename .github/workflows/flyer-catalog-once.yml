@@ -12,4 +12,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Match exact product variants - targeted second pass
-        run: python3 flyer-tools/match_catalogs.py
+        run: python3 flyer-tools/match_additional.py
