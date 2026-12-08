@@ -1,5 +1,159 @@
-// Manufacturer variant-linked photos, exact SKU or barcode and successful HTTP image response.
+// Manufacturer-first images, supplemented by exact UPC/SKU matches from FFO's own product catalog.
 window.FFO_IMAGES = {
+  "Ohero Trident J-Circle Wide Gap 1/0 Pro Pack": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-trident-j-circle-wide-gap-hook.html?id=79824627",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Trident J-Circle Wide Gap Hook",
+    "variantTitle": "\"Size: 1/0\",\"Qty: Pro Pack\""
+  },
+  "Ohero Trident J-Circle Wide Gap 10 Pro Pack": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-trident-j-circle-wide-gap-hook.html?id=79824532",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Trident J-Circle Wide Gap Hook",
+    "variantTitle": "\"Size: 10\",\"Qty: Pro Pack\""
+  },
+  "Ohero Trident J-Circle Wide Gap 2/0 Pro Pack": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-trident-j-circle-wide-gap-hook.html?id=79824622",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Trident J-Circle Wide Gap Hook",
+    "variantTitle": "\"Size: 2/0\",\"Qty: Pro Pack\""
+  },
+  "Ohero Trident J-Circle Wide Gap 4 Pro Pack": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-trident-j-circle-wide-gap-hook.html?id=79824558",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Trident J-Circle Wide Gap Hook",
+    "variantTitle": "\"Size: 4\",\"Qty: Pro Pack\""
+  },
+  "Ohero Trident J-Circle Wide Gap 4/0 Pro Pack": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-trident-j-circle-wide-gap-hook.html?id=79824554",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Trident J-Circle Wide Gap Hook",
+    "variantTitle": "\"Size: 4/0\",\"Qty: Pro Pack\""
+  },
+  "Ohero Trident J-Circle Wide Gap 6 Pro Pack": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-trident-j-circle-wide-gap-hook.html?id=79824645",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Trident J-Circle Wide Gap Hook",
+    "variantTitle": "\"Size: 6\",\"Qty: Pro Pack\""
+  },
+  "Ohero Trident J-Circle Wide Gap 6/0 Pro Pack": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-trident-j-circle-wide-gap-hook.html?id=79824615",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Trident J-Circle Wide Gap Hook",
+    "variantTitle": "\"Size: 6/0\",\"Qty: Pro Pack\""
+  },
+  "Ohero Trident J-Circle Wide Gap 7/0 Pro Pack": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-trident-j-circle-wide-gap-hook.html?id=79824482",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Trident J-Circle Wide Gap Hook",
+    "variantTitle": "\"Size: 7/0\",\"Qty: Pro Pack\""
+  },
+  "Ohero Trident J-Circle Wide Gap 8 Pro Pack": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-trident-j-circle-wide-gap-hook.html?id=79824492",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Trident J-Circle Wide Gap Hook",
+    "variantTitle": "\"Size: 8\",\"Qty: Pro Pack\""
+  },
+  "Ohero Trident J-Circle Wide Gap 8/0 Pro Pack": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-trident-j-circle-wide-gap-hook.html?id=79824607",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Trident J-Circle Wide Gap Hook",
+    "variantTitle": "\"Size: 8/0\",\"Qty: Pro Pack\""
+  },
+  "Scott Fly Rods Wave 9' 8 wt 4 pc": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/61861102/scott-fly-rods-wave.jpg",
+    "source": "https://www.flfishingoutfitters.com/scott-fly-rods-wave.html?id=102994559",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Scott Fly Rods Wave",
+    "variantTitle": "\"Length: 9'\",\"Weight: 8 wt\",\"Piece : 4 pc\""
+  },
+  "Scott Fly Rods Wave 9' 9 wt 4 pc": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/61861102/scott-fly-rods-wave.jpg",
+    "source": "https://www.flfishingoutfitters.com/scott-fly-rods-wave.html?id=102994562",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Scott Fly Rods Wave",
+    "variantTitle": "\"Length: 9'\",\"Weight: 9 wt\",\"Piece : 4 pc\""
+  },
+  "Echo Boost Blue Fly Rod 9' 11wt 4pc": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/61597564/echo-boost-blue-fly-rod.jpg",
+    "source": "https://www.flfishingoutfitters.com/echo-boost-blue-fly-rod.html?id=99398975",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Echo Boost Blue Fly Rod",
+    "variantTitle": "\"Length: 9'\",\"Weight: 11wt\",\"Piece : 4pc\""
+  },
+  "Echo Boost Blue Fly Rod 9' 12wt 4pc": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/61597564/echo-boost-blue-fly-rod.jpg",
+    "source": "https://www.flfishingoutfitters.com/echo-boost-blue-fly-rod.html?id=99398993",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Echo Boost Blue Fly Rod",
+    "variantTitle": "\"Length: 9'\",\"Weight: 12wt\",\"Piece : 4pc\""
+  },
+  "Ohero Short Handle Rubber Landing Net 13.5\" X 11.8\" 8.4\" Black": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/43541651/ohero-ohero-short-handle-rubber-landing-net.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-short-handle-rubber-landing-net.html?id=79816219",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Short Handle Rubber Landing Net",
+    "variantTitle": "\"Hoop Size: 13.5\"\" X 11.8\"\"\",\"Length & Material: 8.4\"\"\",\"Design & Color: Black\""
+  },
+  "Ohero Short Handle Rubber Landing Net 13.5\" X 11.8\" 8.4\" White": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/43541653/900x900x3/image.jpg",
+    "source": "https://www.flfishingoutfitters.com/ohero-short-handle-rubber-landing-net.html?id=79816221",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Ohero Short Handle Rubber Landing Net",
+    "variantTitle": "\"Hoop Size: 13.5\"\" X 11.8\"\"\",\"Length & Material: 8.4\"\"\",\"Design & Color: White\""
+  },
+  "Costa Del Mar Diego Sunglasses Matte Black Blue Mirror Glass": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/55418591/costa-del-mar-costa-del-mar-diego-sunglasses.jpg",
+    "source": "https://www.flfishingoutfitters.com/costa-del-mar-diego-sunglasses.html?id=91175716",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Costa Del Mar Diego Sunglasses",
+    "variantTitle": "\"Frame Color: Matte Black\",\"Lens Color: Blue Mirror\",\"Lens Material: Glass\""
+  },
+  "Fitzgerald AquaFin Spinning Rod 7' 6\" 6-12lb": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/65379637/fitzgerald-aquafin-spinning-rod.jpg",
+    "source": "https://www.flfishingoutfitters.com/fitzgerald-aquafin-spinning-rod.html?id=106380075",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Fitzgerald AquaFin Spinning Rod",
+    "variantTitle": "\"Length: 7' 6\"\"\",\"Power: 6-12lb\""
+  },
+  "MirrOlure Skin Series C-Eyes XL Mirodine Suspending Twitchbait SHAD": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/74636409/900x900x3/image.jpg",
+    "source": "https://www.flfishingoutfitters.com/mirrolure-skin-series-c-eyes-xl-mirodine.html?id=115534833",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Mirrolure Skin Series C-Eyes XL Mirodine",
+    "variantTitle": "Color : SHAD"
+  },
+  "Plano Weekend Series™ DLX Tackle Case 3700": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/54224910/plano-plano-weekend-series-dlx-tackle-case-3700.jpg",
+    "source": "https://www.flfishingoutfitters.com/plano-weekend-series-dlx-tackle-case-3700.html?id=56894743",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Plano Weekend Series™ DLX Tackle Case 3700",
+    "variantTitle": "Plano Weekend Series™ DLX Tackle Case 3700"
+  },
+  "Yeti Rambler 30oz Tumbler Rescue Red": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/72618833/900x900x3/image.jpg",
+    "source": "https://www.flfishingoutfitters.com/yeti-rambler-30oz-tumbler.html?id=115098034",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Yeti Rambler 30oz Tumbler",
+    "variantTitle": "Color : Rescue Red"
+  },
+  "Yo-Zuri 3DB Jerkbait Deep Clear Pro Blue": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/61777829/yo-zuri-yo-zuri-3db-jerkbait-deep.jpg",
+    "source": "https://www.flfishingoutfitters.com/yo-zuri-3db-jerkbait-deep.html?id=102455932",
+    "match": "FFO variant SKU/UPC",
+    "catalogTitle": "Yo-Zuri 3DB Jerkbait Deep",
+    "variantTitle": "Color : Clear Pro Blue"
+  },
   "Bubba Blade Smart Fish Scale": {
     "url": "https://www.bubba.com/dw/image/v2/BCNX_PRD/on/demandware.static/-/Sites-bubbablade-master/default/dw21031b44/images/1186932/1186932-14.jpg?sh=584&sw=1000",
     "source": "https://www.bubba.com/bubba-smart-fish-scale/1186932.html"
