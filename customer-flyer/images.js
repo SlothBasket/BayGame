@@ -400,5 +400,67 @@ window.FFO_IMAGES = {
     "match": "manufacturer SKU",
     "catalogTitle": "DRIFT FRY 5.2",
     "variantTitle": "5.2\" (5/pack) / Sweet Wakasagi"
+  },
+  "Hatch Iconic Fly Reel  7+ Clear/Blue": {
+    "url": "https://cdn.shopify.com/s/files/1/0112/7579/6576/products/Iconic7PlusReel_ClearBlue_LargeArbor_Back.jpg?v=1621621238",
+    "source": "https://hatchoutdoors.com/products/iconic-fly-reel-7-plus?variant=37766276284579",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Iconic Fly Reel, 7 Plus",
+    "variantTitle": "Clear/Blue / Large Arbor"
+  },
+  "Ross Reels Animas Fly Reel Matte Olive 4/5": {
+    "url": "https://cdn.shopify.com/s/files/1/0862/7178/7287/files/animas-olive-reel.jpg?v=1756145717",
+    "source": "https://mayflyoutdoors.com/products/ross-reels-animas?variant=52358129549676",
+    "match": "manufacturer SKU",
+    "catalogTitle": "ANIMAS",
+    "variantTitle": "Matte Olive / 4/5"
+  },
+  "Rapala DT (Dives-To) Series Crankbait 2-1/4\"(DT10) Hot Mustard": {
+    "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/f/7/f7a11435836150_pfftf5jvh52jta0a15a3929523_dcb390bd.png",
+    "source": "https://www.rapala.com/us_en/dt-dives-to-series?childSku=us-DT10HM",
+    "match": "manufacturer selected SKU",
+    "catalogTitle": "Rapala DT (Dives-To) Series Crankbait 2-1/4\"(DT10) Hot Mustard"
+  },
+  "Rapala DT (Dives-To) Series Crankbait 2-1/4\"(DT10) Shad": {
+    "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/2/a/2aad7b3eb1e4c4_eevvk1mjpd3p1fcj43vbaikc75_1364e531.png",
+    "source": "https://www.rapala.com/us_en/dt-dives-to-series?childSku=us-DT10SD",
+    "match": "manufacturer selected SKU",
+    "catalogTitle": "Rapala DT (Dives-To) Series Crankbait 2-1/4\"(DT10) Shad"
+  },
+  "Rapala DT (Dives-To) Series Crankbait 2-1/4\"(DT10) Smash": {
+    "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/1/4/142b4ec1642509_cro98ud2bl67t9qi1vkrc2to0e_8a37c63d.png",
+    "source": "https://www.rapala.com/us_en/dt-dives-to-series?childSku=us-DT10SMSH",
+    "match": "manufacturer selected SKU",
+    "catalogTitle": "Rapala DT (Dives-To) Series Crankbait 2-1/4\"(DT10) Smash"
+  },
+  "Rapala DT (Dives-To) Series Crankbait 2-3/4\"(DT16) Hot Mustard": {
+    "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/e/d/eda9a7ddddd016_pfftf5jvh52jta0a15a3929523_dcb390bd.png",
+    "source": "https://www.rapala.com/us_en/dt-dives-to-series?childSku=us-DT16HM",
+    "match": "manufacturer selected SKU",
+    "catalogTitle": "Rapala DT (Dives-To) Series Crankbait 2-3/4\"(DT16) Hot Mustard"
+  },
+  "Rapala DT (Dives-To) Series Crankbait 2-3/4\"(DT16) Shad": {
+    "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/e/c/ec183d31c3a8ca_eevvk1mjpd3p1fcj43vbaikc75_1364e531.png",
+    "source": "https://www.rapala.com/us_en/dt-dives-to-series?childSku=us-DT16SD",
+    "match": "manufacturer selected SKU",
+    "catalogTitle": "Rapala DT (Dives-To) Series Crankbait 2-3/4\"(DT16) Shad"
+  },
+  "Rapala DT (Dives-To) Series Crankbait 2-3/4\"(DT16) Silver": {
+    "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/9/d/9daef41dff7318_ssp4ph72oh0851mjkp2dq3uh18_bd4fd0a5.png",
+    "source": "https://www.rapala.com/us_en/dt-dives-to-series?childSku=us-DT16S",
+    "match": "manufacturer selected SKU",
+    "catalogTitle": "Rapala DT (Dives-To) Series Crankbait 2-3/4\"(DT16) Silver"
+  },
+  "Rapala Floating Magnum 18 Silver": {
+    "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/b/b/bb9aae6cfb8342_48pkdtag3l68n3li5ngp25pb0i_c7e5873e.png",
+    "source": "https://www.rapala.com/us_en/floating-magnum?childSku=us-FMAG18S",
+    "match": "manufacturer selected SKU",
+    "catalogTitle": "Rapala Floating Magnum 18 Silver"
+  },
+  "Rapala Saltwater Skitter Walk 11 Mullet": {
+    "url": "https://www.rapala.eu/img/940/940/resize/catalog/product/b/0/b08644754124ac_g2fn3lhurp5gdfv6s2sfue2833_0877e240.png",
+    "source": "https://www.rapala.com/us_en/saltwater-skitter-walk?childSku=us-SSW11MU",
+    "match": "manufacturer selected SKU",
+    "catalogTitle": "Rapala Saltwater Skitter Walk 11 Mullet"
   }
 };
