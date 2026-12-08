@@ -1,0 +1,14 @@
+name: FFO catalog source check
+on:
+  push:
+    branches: [ffo-customer-flyer]
+    paths: ['.github/workflows/flyer-probe-once.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 flyer-tools/probe_catalog.py
