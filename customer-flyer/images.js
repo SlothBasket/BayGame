@@ -1,4 +1,4 @@
-// Manufacturer and retailer product photography with source links.
+// Manufacturer and retailer product photography; source links retained.
 window.FFO_IMAGES = {
   "Ohero Trident J-Circle Wide Gap 1/0 Pro Pack": {
     "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
@@ -787,5 +787,110 @@ window.FFO_IMAGES = {
     "match": "manufacturer SKU",
     "catalogTitle": "Daiwa Darkwater Spinning Rods",
     "variantTitle": "DRKW70HS"
+  },
+  "Penn Battalion II Slow Pitch Conventional Rod 6'8\" Medium Light": {
+    "url": "https://i5.walmartimages.com/seo/PENN-6-8-Battalion-II-Slow-Pitch-Casting-Rod-Medium-Light-Power_173fc0d6-4b54-45e2-8d12-70be2a4bbb0d.31f317f43e0938f42e063c8effc72795.jpeg",
+    "source": "https://www.walmart.com/ip/119096129",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Penn Squall 40 Lever Drag Combo SQL40LD2040C70LB": {
+    "url": "https://cdn11.bigcommerce.com/s-palssl390t/images/stencil/1280x1280/products/7714/12142/penn-sql40ld2040c70lb-squall-lever-drag-conventional-combo__65803.1696800100.jpg?c=1",
+    "source": "https://www.tackledirect.com/penn-sql40ld2040c70lb-squall-lever-drag-conventional-combo.html",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Shimano Spheros 8000 Combo 9'0\" Heavy 2pc Rod": {
+    "url": "https://fishermenssource.com/cdn/shop/files/shimano-pspsw8000hgasps90h2-spheros-sw-spinning-combo__78145_20_1.jpg?v=1727115396",
+    "source": "https://fishermenssource.com/products/shimano-pspsw8000hgasps90h2-spheros-saltwater-spinning-combo-9ft",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Joy Fish Large Collapsible & Telescopic Landing Net 30\" x 32\" Hoop": {
+    "url": "https://www.ohero.com/cdn/shop/products/2_fe7a9e6e-fd0a-4a6b-9267-1bdf5738bce1_large.png?v=1673468988",
+    "source": "https://www.ohero.com/products/joy-fish-large-telescoping-folding-landing-net-24x48",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Yo-Zuri 3DB Jerkbait (Sp)110mm 4-3/8\" 1/2oz Clear Pro Blue": {
+    "url": "https://i.ebayimg.com/images/g/XUwAAeSwp05quhT3/s-l500.jpg",
+    "source": "https://www.ebay.fr/itm/128102798204",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Savage Gear Pulse Tail 4\" Silver Mullet": {
+    "url": "https://www.savagegear.com/cdn/shop/files/SavageGear_PulseTailMulletLB_Silver_4in_alt2.jpg?v=1726061004&width=1920",
+    "source": "https://www.savagegear.com/products/pulse-tail-mullet-lb",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Yeti Rambler 30oz Travel Mug Sandstone Pink": {
+    "url": "https://www.fiddlestixboutique.com/cdn/shop/files/21071503351_70000003049_YETI_WSL_drinkware_Rambler_30oz_Travel_Mug_Sandstone_Pink_Back_6932_2400x2400_1fce3912-d7d1-46a3-855a-6f76519a8b5f_1000x1000.png?v=1727285246",
+    "source": "https://www.fiddlestixboutique.com/products/yeti-rambler-30oz-travel-mug-sandstone-pink",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Engel Dry Box & Cooler 13Qt Grassland": {
+    "url": "https://www.kroger.com/product/images/large/front/0081621902029",
+    "source": "https://www.kingsoopers.com/p/engel-13-quart-compact-durable-ultimate-leak-proof-dry-box-cooler-grassland-tan/0081621902029",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Plano Wp 3400 Stow Powder Blue": {
+    "url": "https://cdn11.bigcommerce.com/s-7ij2ioq/images/stencil/1280x1280/products/5379397/158515/Plano_PLAS4401_alt1__82056.1699456589.jpg?c=2",
+    "source": "https://www.fish307.com/plano-waterproof-3400-stowaway-marine-box-plas4401/",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Hodgman Mackenzie Cleat Chest Bootfoot 12": {
+    "url": "https://cdn.shoplightspeed.com/shops/608250/files/29483647/400x400x2/hodgman-hodgman-mackenzie-chest-waders-o.jpg",
+    "source": "https://www.anglerschoicetackle.com/hodgman-hodgeman-mackenzie-chest-waders.html",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "NEW 2025 Daiwa D-Vec Cooler Backpack": {
+    "url": "https://www.djs-marine.com/cdn/shop/files/111559CXL.jpg?v=1762893330&width=1946",
+    "source": "https://www.djs-marine.com/products/daiwa-d-vec-cooler-backpack-dvcbp30",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Scott Fly Rods Tidal 9' 0\" 12wt 4pc": {
+    "url": "https://saltflypro.com/cdn/shop/products/large_4f2150f53dc469c8a9bcf0fb53b6b45e-tidal.jpg?v=1545412748",
+    "source": "https://saltflypro.com/products/scott-tidal-saltwater-fly-rods",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Mustad Alpha Point Salt Streamer Hook #1/0  25 CT": {
+    "url": "https://www.jsflyfishing.com/cdn/shop/products/HK-147717-0000_1200x.jpg?v=1673962508",
+    "source": "https://www.jsflyfishing.com/products/heritage-s71sap-saltwater-streamer-fly-hook",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Cortland Line Guide WF7F Sea Foam 100 Ft": {
+    "url": "https://www.cortlandline.com/cdn/shop/files/Guide_LiquidCrystal_Flybox_7c6cb2ea-08f7-4acf-b8fd-ed97c73fe588.jpg?v=1699479235",
+    "source": "https://www.cortlandline.com/products/cortland-liquid-crystal-guide-dq",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Cortland Line Guide WF8F Sea Foam 100 Ft": {
+    "url": "https://www.cortlandline.com/cdn/shop/files/Guide_LiquidCrystal_Flybox_7c6cb2ea-08f7-4acf-b8fd-ed97c73fe588.jpg?v=1699479235",
+    "source": "https://www.cortlandline.com/products/cortland-liquid-crystal-guide-dq",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Cortland Line Guide WF9F Sea Foam 100 Ft": {
+    "url": "https://www.cortlandline.com/cdn/shop/files/Guide_LiquidCrystal_Flybox_7c6cb2ea-08f7-4acf-b8fd-ed97c73fe588.jpg?v=1699479235",
+    "source": "https://www.cortlandline.com/products/cortland-liquid-crystal-guide-dq",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Cortland Line Guide WF10F Sea Foam 100 Ft": {
+    "url": "https://www.cortlandline.com/cdn/shop/files/Guide_LiquidCrystal_Flybox_7c6cb2ea-08f7-4acf-b8fd-ed97c73fe588.jpg?v=1699479235",
+    "source": "https://www.cortlandline.com/products/cortland-liquid-crystal-guide-dq",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Gamakatsu Shiner Straight Eye Hook Size 1/0 6/pack": {
+    "url": "https://fishermandepot.com/cdn/shop/products/Gamakatsu-Shiner-SE-Hook.jpg?v=1701365754&width=900",
+    "source": "https://fishermandepot.com/products/gamakatsu-shiner-se-straight-eye-hooks",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Gamakatsu Shiner Straight Eye Hook Size 3/0 5/pack": {
+    "url": "https://fishermandepot.com/cdn/shop/products/Gamakatsu-Shiner-SE-Hook.jpg?v=1701365754&width=900",
+    "source": "https://fishermandepot.com/products/gamakatsu-shiner-se-straight-eye-hooks",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Gamakatsu Shiner Straight Eye Hook Size 5/0 4/pack": {
+    "url": "https://fishermandepot.com/cdn/shop/products/Gamakatsu-Shiner-SE-Hook.jpg?v=1701365754&width=900",
+    "source": "https://fishermandepot.com/products/gamakatsu-shiner-se-straight-eye-hooks",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
+  },
+  "Nautilus GTR Fly Reel Silver 8/9": {
+    "url": "https://www.madriveroutfitters.com/images/PRODUCT/large/20490_2_.jpg",
+    "source": "https://www.madriveroutfitters.com/p-20490-nautilus-gtr-89-fly-reel.aspx",
+    "match": "individual product search; matching model and color, shared size photo if applicable"
   }
 };
