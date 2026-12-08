@@ -1,4 +1,4 @@
-// Manufacturer and retailer product photography; source links retained.
+// Manufacturer and retailer product photography with source links.
 window.FFO_IMAGES = {
   "Ohero Trident J-Circle Wide Gap 1/0 Pro Pack": {
     "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
@@ -618,9 +618,11 @@ window.FFO_IMAGES = {
     "catalogTitle": "Rapala Saltwater Skitter Walk 11 Mullet"
   },
   "Penn Battle III 2500 LE Spinning Combo 7' 1pc Medium Light": {
-    "url": "https://i5.walmartimages.com/seo/PENN-7-Battle-III-LE-Spinning-Combo-Reel-Size-2500_fdf4bb84-cd32-4a9d-b7e0-d834324d14bf.8ee51c5ba0682a9f9bbb91d97b825e00.jpeg",
-    "source": "https://www.walmart.com/ip/548695029",
-    "match": "individual product search; source model or model/color family photo"
+    "url": "https://cdn.shopify.com/s/files/1/0635/1795/products/penn-btliii2500le701ml-battle-iii-le-spinning-combo.jpg?v=1673642842",
+    "source": "https://onestopmarine.net/products/penn-battle-iii-le-rod-reel-combo-penn-btliii2500le701ml-13673810?variant=32825113673810",
+    "match": "manufacturer SKU",
+    "catalogTitle": "PENN Battle III LE Rod & Reel Combo - PENN",
+    "variantTitle": "2500 / 7' • 1pc / Medium-Light"
   },
   "Penn Battle III 5000 LE Spinning Combo 7' 1pc Medium Heavy": {
     "url": "https://i5.walmartimages.com/seo/PENN-7-Battle-III-LE-Spinning-Combo-Reel-Size-5000_dfbd487c-5181-491f-b6e4-75e153165fb8.32e37b9af46cc4fd21e3581e0cb281f8.png",
@@ -683,14 +685,18 @@ window.FFO_IMAGES = {
     "match": "individual product search; source model or model/color family photo"
   },
   "Bait Buster Ballyhoo 1/2\" sq. 6' 1.5 Lb/Ft Green": {
-    "url": "https://cdn.shoplightspeed.com/shops/633555/files/40306831/900x900x3/image.jpg",
-    "source": "https://www.flfishingoutfitters.com/bait-buster-ballyhoo.html",
-    "match": "individual product search; source model or model/color family photo"
+    "url": "https://cdn.shopify.com/s/files/1/0591/1549/products/CBT-BBA-w-round-lead_42c9f47d-6864-4cd8-8808-8db0dcf1da8b.jpg?v=1535171539",
+    "source": "https://castnetshop.com/products/bait-buster-bait-cast-net-cbt-bba6-6-ft-radius-1-2-sq-mesh?variant=769097747",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Bait Buster Bait Cast Nets CBT-BBA6, 6 ft. Radius, 1/2\" Sq. Mesh",
+    "variantTitle": "Default Title"
   },
   "Bait Buster Ballyhoo 1/2\" sq. 8' 1.5 Lb/Ft Green": {
-    "url": "https://cdn.shoplightspeed.com/shops/633555/files/40306831/900x900x3/image.jpg",
-    "source": "https://www.flfishingoutfitters.com/bait-buster-ballyhoo.html",
-    "match": "individual product search; source model or model/color family photo"
+    "url": "https://cdn.shopify.com/s/files/1/0591/1549/products/CBT-BBA-w-round-lead_2d9b238e-6e92-4e80-a32a-32b2770479a0.jpg?v=1535171507",
+    "source": "https://castnetshop.com/products/bait-buster-bait-cast-net-cbt-bba8-8-ft-radius-1-2-sq-mesh?variant=769097723",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Bait Buster Bait Cast Nets CBT-BBA8, 8 ft. Radius, 1/2\" Sq. Mesh",
+    "variantTitle": "Default Title"
   },
   "Bait Buster Glass Minnow 3/16\" sq. 9' 1.5 Lb/Ft White": {
     "url": "https://www.leefishersports.com/cdn/shop/products/WhiteBaitBuster_2.jpg?v=1641481659",
@@ -698,34 +704,46 @@ window.FFO_IMAGES = {
     "match": "individual product search; source model or model/color family photo"
   },
   "Jack Cast Net 3/8\" sq. 4.5' 0.75 Lb/ft White": {
-    "url": "https://www.leefishersports.com/cdn/shop/files/Jack_cast_net_in_and_out_of_the_bucket.jpg?v=1768933782",
-    "source": "https://www.leefishersports.com/products/jack-series-bait-cast-net",
-    "match": "individual product search; source model or model/color family photo"
+    "url": "https://cdn.shopify.com/s/files/1/0515/0041/products/JACKNETSPICB.jpg?v=1667933326",
+    "source": "https://b2b.leefisherintl.com/products/jack-cast-net-3-8-sq-mesh?variant=1402606403",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Jack Cast Net - 3/8\" Sq Mesh",
+    "variantTitle": "4.5 ft"
   },
   "Jack Cast Net 3/8\" sq. 5' 0.75 Lb/ft White": {
-    "url": "https://www.leefishersports.com/cdn/shop/files/Jack_cast_net_in_and_out_of_the_bucket.jpg?v=1768933782",
-    "source": "https://www.leefishersports.com/products/jack-series-bait-cast-net",
-    "match": "individual product search; source model or model/color family photo"
+    "url": "https://cdn.shopify.com/s/files/1/0515/0041/products/JACKNETSPICC.jpg?v=1667933347",
+    "source": "https://b2b.leefisherintl.com/products/jack-cast-net-3-8-sq-mesh?variant=1402606467",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Jack Cast Net - 3/8\" Sq Mesh",
+    "variantTitle": "5 ft"
   },
   "Ohero Platinum Series Spinning Rod 7'6\" Heavy": {
-    "url": "https://www.leefisherfishing.com/cdn/shop/products/platinumrod3.jpg?v=1446671706",
-    "source": "https://www.leefisherfishing.com/products/platinum-series-rods",
-    "match": "individual product search; source model or model/color family photo"
+    "url": "https://cdn.shopify.com/s/files/1/0515/0041/products/platinum.jpeg?v=1571272904",
+    "source": "https://b2b.leefisherintl.com/products/ohero-platinum-series-inshore-spinning-rods?variant=701425399",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Ohero Platinum Series Inshore Spinning Rods",
+    "variantTitle": "7 ft. 6 in. / Heavy"
   },
   "Ohero Gold Series Spinning Rod 7'6\" Heavy": {
-    "url": "https://b2b.leefisherintl.com/cdn/shop/products/gold-rod-spinning_1024x1024.jpeg?v=1571272904",
-    "source": "https://b2b.leefisherintl.com/products/ohero-gold-series-inshore-spinning-casting-rods",
-    "match": "individual product search; source model or model/color family photo"
+    "url": "https://cdn.shopify.com/s/files/1/0515/0041/products/gold-rod-spinning.jpeg?v=1571272904",
+    "source": "https://b2b.leefisherintl.com/products/ohero-gold-series-inshore-spinning-casting-rods?variant=701425347",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Ohero Gold Series Inshore Spinning / Casting Rods",
+    "variantTitle": "7 ft. 6 in. / Heavy / Spinning"
   },
   "Ohero Gold Series Spinning Rod 7'6\" Medium": {
-    "url": "https://b2b.leefisherintl.com/cdn/shop/products/gold-rod-spinning_1024x1024.jpeg?v=1571272904",
-    "source": "https://b2b.leefisherintl.com/products/ohero-gold-series-inshore-spinning-casting-rods",
-    "match": "individual product search; source model or model/color family photo"
+    "url": "https://cdn.shopify.com/s/files/1/0515/0041/products/gold-rod-spinning.jpeg?v=1571272904",
+    "source": "https://b2b.leefisherintl.com/products/ohero-gold-series-inshore-spinning-casting-rods?variant=701425339",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Ohero Gold Series Inshore Spinning / Casting Rods",
+    "variantTitle": "7 ft. 6 in. / Medium / Spinning"
   },
   "Ohero Gold Series Spinning Rod 7'6\" Medium Light": {
-    "url": "https://b2b.leefisherintl.com/cdn/shop/products/gold-rod-spinning_1024x1024.jpeg?v=1571272904",
-    "source": "https://b2b.leefisherintl.com/products/ohero-gold-series-inshore-spinning-casting-rods",
-    "match": "individual product search; source model or model/color family photo"
+    "url": "https://cdn.shopify.com/s/files/1/0515/0041/products/gold-rod-spinning.jpeg?v=1571272904",
+    "source": "https://b2b.leefisherintl.com/products/ohero-gold-series-inshore-spinning-casting-rods?variant=701425335",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Ohero Gold Series Inshore Spinning / Casting Rods",
+    "variantTitle": "7 ft. 6 in. / Medium Light / Spinning"
   },
   "Daiwa J-Braid x8 Grand 8 Strand Braid 10Lb $/yd Chartreuse Single": {
     "url": "https://reeldealbaitandtackle.com/cdn/shop/files/daiwa-j-braid-x8-grand-braided-line-chartreuse.jpg?v=1716670986&width=1946",
@@ -741,5 +759,33 @@ window.FFO_IMAGES = {
     "url": "https://reeldealbaitandtackle.com/cdn/shop/files/daiwa-j-braid-x8-grand-braided-line-chartreuse.jpg?v=1716670986&width=1946",
     "source": "https://reeldealbaitandtackle.com/products/daiwa-j-braid-x8-bulk-spool-3000yds",
     "match": "individual product search; source model or model/color family photo"
+  },
+  "Lamson Guru S-Series -3+ Blaze": {
+    "url": "https://cdn.shopify.com/s/files/1/0706/2700/0610/files/201-lamson-guru-s-fly-reel-blaze-01.jpg?v=1761237657",
+    "source": "https://thespeckledtroutoutfitters.com/products/201-lamson-guru-s-reel?variant=49842978947362",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Lamson Guru S Fly Reel",
+    "variantTitle": "Blaze / -3+"
+  },
+  "Lamson Guru S-Series -5+ Blaze": {
+    "url": "https://cdn.shopify.com/s/files/1/0706/2700/0610/files/201-lamson-guru-s-fly-reel-blaze-01.jpg?v=1761237657",
+    "source": "https://thespeckledtroutoutfitters.com/products/201-lamson-guru-s-reel?variant=49842978980130",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Lamson Guru S Fly Reel",
+    "variantTitle": "Blaze / -5+"
+  },
+  "Daiwa Darkwater Saltwater Spinning Rod 7'0\" M": {
+    "url": "https://cdn.shopify.com/s/files/1/0026/3153/2601/files/Daiwa_Darkwater_Spinning_Rods1.jpg?v=1764905052",
+    "source": "https://www.jbtackle.com/products/daiwa-darkwater-spinning-rods?variant=50314349150528",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Daiwa Darkwater Spinning Rods",
+    "variantTitle": "DRKW70MS"
+  },
+  "Daiwa Darkwater Saltwater Spinning Rod 7'0\" H": {
+    "url": "https://cdn.shopify.com/s/files/1/0026/3153/2601/files/Daiwa_Darkwater_Spinning_Rods1.jpg?v=1764905052",
+    "source": "https://www.jbtackle.com/products/daiwa-darkwater-spinning-rods?variant=50314350264640",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Daiwa Darkwater Spinning Rods",
+    "variantTitle": "DRKW70HS"
   }
 };
