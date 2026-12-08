@@ -1,4 +1,4 @@
-// Manufacturer variant-linked images, matched by exact SKU or barcode and HTTP image response; legacy manual matches retained where verified.
+// Manufacturer variant-linked photos, exact SKU or barcode and successful HTTP image response.
 window.FFO_IMAGES = {
   "Bubba Blade Smart Fish Scale": {
     "url": "https://www.bubba.com/dw/image/v2/BCNX_PRD/on/demandware.static/-/Sites-bubbablade-master/default/dw21031b44/images/1186932/1186932-14.jpg?sh=584&sw=1000",
@@ -337,5 +337,68 @@ window.FFO_IMAGES = {
     "match": "manufacturer SKU",
     "catalogTitle": "TRD SpinZ™",
     "variantTitle": "Colorado (3-pack) / Silver"
+  },
+  "Jackall Rerange 95 RT Hollow Minnow 95mm": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/zitvqfvyffksy2crhjgf.png?v=1771522490",
+    "source": "https://fishshop.shimano.com/products/rerange-95?variant=61609065677170",
+    "match": "manufacturer SKU",
+    "catalogTitle": "RERANGE 95",
+    "variantTitle": "3.7in - 95mm / RT HOLO MINNOW"
+  },
+  "Jackall Rerange 95 Ghost Wakasagi 95mm": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/ioqowzwxkcsixq5jjefl.png?v=1771522490",
+    "source": "https://fishshop.shimano.com/products/rerange-95?variant=61609065709938",
+    "match": "manufacturer SKU",
+    "catalogTitle": "RERANGE 95",
+    "variantTitle": "3.7in - 95mm / GHOST WAKASAGI"
+  },
+  "Jackall Rerange 95 Blue Pearl Shad 95mm": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/htg0peyvngfmsjhanz3n.png?v=1771522490",
+    "source": "https://fishshop.shimano.com/products/rerange-95?variant=61609065775474",
+    "match": "manufacturer SKU",
+    "catalogTitle": "RERANGE 95",
+    "variantTitle": "3.7in - 95mm / BLUE PEARL SHAD"
+  },
+  "Jackall Rerange 95 Secret Shad II 95mm": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/unvgbwyetcanvierisrc.png?v=1771522490",
+    "source": "https://fishshop.shimano.com/products/rerange-95?variant=61609065841010",
+    "match": "manufacturer SKU",
+    "catalogTitle": "RERANGE 95",
+    "variantTitle": "3.7in - 95mm / SECRET SHAD II"
+  },
+  "Jackall Rerange 95 HL Silver Shad 95mm": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/igmdhdweukyr88m68eiy.png?v=1771522490",
+    "source": "https://fishshop.shimano.com/products/rerange-95?variant=61609065873778",
+    "match": "manufacturer SKU",
+    "catalogTitle": "RERANGE 95",
+    "variantTitle": "3.7in - 95mm / HL SILVER SHAD"
+  },
+  "Jackall, JRIS007-CHBP, Riser Bait 007R, 8.2 g, 70mm, Sinking, Chartreuse Black Pearl": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/eiynr4emergxd1stzyml.png?v=1772373994",
+    "source": "https://fishshop.shimano.com/products/riser-bait?variant=61609058304370",
+    "match": "manufacturer SKU",
+    "catalogTitle": "RISER BAIT 007",
+    "variantTitle": "2.8 in / CHARTBLACKPEARL"
+  },
+  "Jackall, JRIS007-CHR, Riser Bait 007R, 8.2 g, 70mm, Sinking, RT Chrome": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/fyrnjhz00vvzecejmav1.png?v=1771522477",
+    "source": "https://fishshop.shimano.com/products/riser-bait?variant=61609058533746",
+    "match": "manufacturer SKU",
+    "catalogTitle": "RISER BAIT 007",
+    "variantTitle": "2.8 in / CHROME"
+  },
+  "Jackall Driftfry Fish Bait 5.2\" Dark Thunder Clear Silver": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/tlcujgyepngfr4tvbbut.png?v=1787687648",
+    "source": "https://fishshop.shimano.com/products/drift-fry?variant=61609058664818",
+    "match": "manufacturer SKU",
+    "catalogTitle": "DRIFT FRY 5.2",
+    "variantTitle": "5.2\" (5/pack) / Dark ThunderClear Silver"
+  },
+  "Jackall Driftfry Fish Bait 5.2\" Sweet Wakasagi": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/aydtmerrwmlne2qjsu9c.png?v=1787687648",
+    "source": "https://fishshop.shimano.com/products/drift-fry?variant=61609058730354",
+    "match": "manufacturer SKU",
+    "catalogTitle": "DRIFT FRY 5.2",
+    "variantTitle": "5.2\" (5/pack) / Sweet Wakasagi"
   }
 };
