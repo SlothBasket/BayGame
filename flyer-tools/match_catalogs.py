@@ -5,12 +5,14 @@ data=json.loads((ROOT/'variant-identifiers.json').read_text())
 entries=data['entries']
 assert hashlib.sha256('\n'.join(e['name'] for e in entries).encode()).hexdigest()==data['nameHash'], 'Names do not align with source CSV'
 sources=[
+ ('https://www.ohero.com', ('Ohero',)),
  ('https://www.leefishersports.com', ('Ohero','Joy Fish','Bait Buster','Jack Cast','Lee Fisher')),
  ('https://engelcoolers.com',('Engel',)),
  ('https://grundens.com',('Grundens',)),
  ('https://www.lamsonflyfishing.com',('Lamson',)),
  ('https://www.nomadtackle.com',('Nomad',)),
- ('https://fishshop.shimano.com',('Shimano','Jackall','PowerPro')),
+ ('https://fishshop.shimano.com/collections/jackall',('Jackall',)),
+ ('https://fishshop.shimano.com',('Shimano','PowerPro')),
  ('https://www.cortlandline.com',('Cortland',)),
  ('https://www.pennfishing.com',('Penn',)),
  ('https://www.abugarcia.com',('Abu Garcia',)),
@@ -36,6 +38,9 @@ def match_variant(e,v):
 def find_image(p,v):
     imgs=p.get('images') or [];vid=v.get('id')
     exact=[im for im in imgs if im.get('id')==v.get('image_id') and v.get('image_id') or vid in (im.get('variant_ids') or [])]
+    if not exact and v.get('sku'):
+        part=re.escape(str(v['sku']).casefold())
+        exact=[im for im in imgs if re.search(r'(?<![a-z0-9])'+part+r'(?![a-z0-9])',urllib.parse.unquote(urllib.parse.urlsplit(im.get('src') or '').path).casefold())]
     if not exact and len(p.get('variants') or [])==1:exact=imgs[:1]
     if not exact:return None
     im=exact[0];url=im.get('src') or ''
@@ -44,14 +49,14 @@ def find_image(p,v):
     if (im.get('width') or 1000)<200 or (im.get('height') or 1000)<200:return None
     return url
 def scan(source):
-    site,prefixes=source; targets=[e for e in entries if e['name'].casefold().startswith(tuple(x.casefold() for x in prefixes)) and (e['upc'] or e['sku'])]
+    catalog,prefixes=source; site=urllib.parse.urlsplit(catalog).scheme+'://'+urllib.parse.urlsplit(catalog).netloc; targets=[e for e in entries if e['name'].casefold().startswith(tuple(x.casefold() for x in prefixes)) and (e['upc'] or e['sku'])]
     found={};candidates={};pages=0;status='ok'
     try:
         rp=urllib.robotparser.RobotFileParser();rp.set_url(site+'/robots.txt')
         rp.parse(request(site+'/robots.txt',200000).decode('utf-8','replace').splitlines())
         delay=max(1,rp.crawl_delay(UA) or rp.crawl_delay('*') or 1)
         for page in range(1,9):
-            url=site+'/products.json?limit=250&page='+str(page)
+            url=catalog+'/products.json?limit=250&page='+str(page)
             if not rp.can_fetch(UA,url):status='catalog disallowed by robots';break
             time.sleep(delay)
             products=json.loads(request(url)).get('products',[]);pages+=1
@@ -67,7 +72,7 @@ def scan(source):
     except Exception as e:status=type(e).__name__+': '+str(e)[:150]
     for name,vals in candidates.items():
         if len({x['url'] for x in vals})==1:found[name]=vals[0]
-    return site, len(targets), pages, status, found
+    return catalog, len(targets), pages, status, found
 def main():
     results={}
     with cf.ThreadPoolExecutor(max_workers=5) as pool:
