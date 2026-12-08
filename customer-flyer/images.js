@@ -1,37 +1,50 @@
-// Manufacturer catalog media mapped to exact listed models. checked indicates image retrieved during review; other links are official catalog references, not visually verified. Failed loads are hidden.
+// Manufacturer variant-linked images, matched by exact SKU or barcode and HTTP image response; legacy manual matches retained where verified.
 window.FFO_IMAGES = {
   "Bubba Blade Smart Fish Scale": {
     "url": "https://www.bubba.com/dw/image/v2/BCNX_PRD/on/demandware.static/-/Sites-bubbablade-master/default/dw21031b44/images/1186932/1186932-14.jpg?sh=584&sw=1000",
     "source": "https://www.bubba.com/bubba-smart-fish-scale/1186932.html"
   },
   "Nomad Design Madmacs 160mm Sinking High Speed Lure Pink Lava": {
-    "url": "https://www.nomadtackle.com/cdn/shop/products/MADMACS160-PL.png?v=1685132665&width=3840",
-    "source": "https://www.nomadtackle.com/products/madmacs-160-sinking-high-speed-6"
+    "url": "https://cdn.shopify.com/s/files/1/0012/7247/9801/products/MADMACS160-PL.png?v=1685132665",
+    "source": "https://www.nomadtackle.com/products/madmacs-160-sinking-high-speed-6?variant=42629736694007",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Madmacs 160 High Speed Sinking 6\"",
+    "variantTitle": "Pink Lava"
   },
   "Engel Dry Box & Cooler 13Qt Radiant Red": {
-    "url": "https://engelcoolers.com/cdn/shop/files/UC13R-3.jpg?v=1723495732&width=2500",
-    "source": "https://engelcoolers.com/products/13qt-drybox-cooler",
-    "checked": true
+    "url": "https://cdn.shopify.com/s/files/1/0343/7179/7125/files/UC13R-3.jpg?v=1723495732",
+    "source": "https://engelcoolers.com/products/13qt-drybox-cooler?variant=40712213954693",
+    "match": "manufacturer SKU",
+    "catalogTitle": "ENGEL 13-Quart Drybox/Cooler",
+    "variantTitle": "Red"
   },
   "Engel Dry Box & Cooler 13Qt Yellow": {
-    "url": "https://engelcoolers.com/cdn/shop/files/UC13-FLY-4.jpg?v=1734986616&width=2500",
-    "source": "https://engelcoolers.com/products/13qt-drybox-cooler",
-    "checked": true
+    "url": "https://cdn.shopify.com/s/files/1/0343/7179/7125/files/UC13-FLY-4.jpg?v=1734986616",
+    "source": "https://engelcoolers.com/products/13qt-drybox-cooler?variant=41072951787653",
+    "match": "manufacturer SKU",
+    "catalogTitle": "ENGEL 13-Quart Drybox/Cooler",
+    "variantTitle": "Fighting Lady Yellow"
   },
   "Engel Dry Box & Cooler 13Qt Hi-Vis Orange": {
-    "url": "https://engelcoolers.com/cdn/shop/products/UC13-OHV-front-closed.jpg?v=1763666586&width=2500",
-    "source": "https://engelcoolers.com/products/13qt-drybox-cooler",
-    "checked": false
+    "url": "https://cdn.shopify.com/s/files/1/0343/7179/7125/products/UC13-OHV-front-closed.jpg?v=1763666586",
+    "source": "https://engelcoolers.com/products/13qt-drybox-cooler?variant=33987482812549",
+    "match": "manufacturer SKU",
+    "catalogTitle": "ENGEL 13-Quart Drybox/Cooler",
+    "variantTitle": "Orange High Viz"
   },
   "Lamson Litespeed M Fly Reel Ultramarine 8": {
-    "url": "https://www.lamsonflyfishing.com/cdn/shop/products/LSM8REEL_UM_HERO_FR-WEB.png?v=1616003681&width=1080",
-    "source": "https://www.lamsonflyfishing.com/products/litespeed-m",
-    "checked": true
+    "url": "https://cdn.shopify.com/s/files/1/0530/4320/0185/products/LSM8REEL_UM_HERO_FR-WEB.png?v=1616003681",
+    "source": "https://www.lamsonflyfishing.com/products/litespeed-m?variant=38723375464633",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Litespeed M",
+    "variantTitle": "8 / Reel / Ultramarine"
   },
   "Lamson Litespeed M Fly Reel Riviera 8": {
-    "url": "https://www.lamsonflyfishing.com/cdn/shop/products/LSM8REEL_RIV_HERO_FR-WEB.png?v=1616003681&width=1080",
-    "source": "https://www.lamsonflyfishing.com/products/litespeed-m",
-    "checked": false
+    "url": "https://cdn.shopify.com/s/files/1/0530/4320/0185/products/LSM8REEL_RIV_HERO_FR-WEB.png?v=1616003681",
+    "source": "https://www.lamsonflyfishing.com/products/litespeed-m?variant=38723350200505",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Litespeed M",
+    "variantTitle": "8 / Reel / Riviera"
   },
   "Bubba Blade 110V Electric Corded Fillet Knife": {
     "url": "https://www.bubba.com/dw/image/v2/BCNX_PRD/on/demandware.static/-/Sites-bubbablade-master/default/dw54db1e33/images/1095704/original/1095704_FrontRight_7inEFLEX.jpg?sh=584&sw=1000",
@@ -39,33 +52,290 @@ window.FFO_IMAGES = {
     "checked": true
   },
   "Joy Fish Minnow 1/4\" sq. 12' 1.25 Lb/ft White": {
-    "url": "https://www.leefishersports.com/cdn/shop/products/bucket_70182c8c-b468-4d73-80a9-be0f157e7c71.png?v=1566938410",
-    "source": "https://www.leefishersports.com/products/joy-fish-series-minnow-cast-net",
-    "checked": false
-  },
-  "Joy Fish Large Collapsible & Telescopic Landing Net 32\" x 36\" Hoop": {
-    "url": "https://www.leefishersports.com/cdn/shop/products/6_f5d9311c-f067-4fa6-b9f4-5799ad625feb_600x.png?v=1581688041",
-    "source": "https://www.leefishersports.com/products/joy-fish-large-telescoping-folding-landing-net-32x36",
-    "checked": false
-  },
-  "Joy Fish Large Collapsible & Telescopic Landing Net 30\" x 32\" Hoop": {
-    "url": "https://www.leefishersports.com/cdn/shop/products/2_fe7a9e6e-fd0a-4a6b-9267-1bdf5738bce1_600x.png?v=1581708015",
-    "source": "https://www.leefishersports.com/products/joy-fish-large-telescoping-folding-landing-net-24x48",
-    "checked": false
+    "url": "https://cdn.shopify.com/s/files/1/0156/5920/4656/products/bucket_70182c8c-b468-4d73-80a9-be0f157e7c71.png?v=1566938410",
+    "source": "https://www.leefishersports.com/products/joy-fish-series-minnow-cast-net?variant=32383408865328",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Joy Fish Cast Net - 1/4\" Sq. Minnow Mesh",
+    "variantTitle": "12 ft"
   },
   "Ohero Gold Series Casting Rod 6'6\" Medium Light": {
-    "url": "https://www.leefishersports.com/cdn/shop/products/Gold_Series.jpg?v=1566938488",
-    "source": "https://www.leefishersports.com/products/ohero-gold-series-casting-rods",
-    "checked": false
+    "url": "https://cdn.shopify.com/s/files/1/0156/5920/4656/products/Gold_Series.jpg?v=1566938488",
+    "source": "https://www.leefishersports.com/products/ohero-gold-series-casting-rods?variant=22838411755568",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Ohero Gold Series Casting Rods",
+    "variantTitle": "6'6 ft / Medium Light"
   },
   "Nomad Design DTX Minnow 125 Sinking Lure Sardine": {
-    "url": "https://www.nomadtackle.com/cdn/shop/products/DTX125-S-SAR_300x.png?v=1651726361",
-    "source": "https://www.nomadtackle.com/products/dtx-minnow-sinking-125-5",
-    "checked": false
+    "url": "https://cdn.shopify.com/s/files/1/0012/7247/9801/products/DTX125-S-SAR.png?v=1651726361",
+    "source": "https://www.nomadtackle.com/products/dtx-minnow-sinking-125-5?variant=42629731320055",
+    "match": "manufacturer SKU",
+    "catalogTitle": "DTX Minnow 125 Sinking 5\"",
+    "variantTitle": "Sardine"
   },
   "Ohero Gold Series Casting Rod 7'0\" Medium": {
-    "url": "https://www.leefishersports.com/cdn/shop/products/Gold_Series.jpg?v=1566938488",
-    "source": "https://www.leefishersports.com/products/ohero-gold-series-casting-rods",
-    "checked": false
+    "url": "https://cdn.shopify.com/s/files/1/0156/5920/4656/products/Gold_Series.jpg?v=1566938488",
+    "source": "https://www.leefishersports.com/products/ohero-gold-series-casting-rods?variant=22838580641840",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Ohero Gold Series Casting Rods",
+    "variantTitle": "7 ft / Medium"
+  },
+  "Ohero Trident Wide Gap Worm 1/0 Pro Pack": {
+    "url": "https://cdn.shopify.com/s/files/1/0156/5920/4656/products/4_4bdc45bc-596a-45a3-ae8b-45251aa4692c.jpg?v=1566938523",
+    "source": "https://www.leefishersports.com/products/trident-hook-bait-buster-wide-gap-worm-hook-pro-pack?variant=22853148311600",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Trident Hook Wide Gap Worm Hook  AK Series- Pro Pack",
+    "variantTitle": "1/0"
+  },
+  "Ohero Trident Wide Gap Worm 5/0 Pro Pack": {
+    "url": "https://cdn.shopify.com/s/files/1/0156/5920/4656/products/8_8d63a4c4-ab1f-4928-b0b0-e1de067e6537.jpg?v=1566938523",
+    "source": "https://www.leefishersports.com/products/trident-hook-bait-buster-wide-gap-worm-hook-pro-pack?variant=22853148442672",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Trident Hook Wide Gap Worm Hook  AK Series- Pro Pack",
+    "variantTitle": "5/0"
+  },
+  "Ohero Trident Wide Gap Worm 6/0 Pro Pack": {
+    "url": "https://cdn.shopify.com/s/files/1/0156/5920/4656/products/9_546d4e03-294d-41b9-a599-826c7922a8de.jpg?v=1566938523",
+    "source": "https://www.leefishersports.com/products/trident-hook-bait-buster-wide-gap-worm-hook-pro-pack?variant=22853148475440",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Trident Hook Wide Gap Worm Hook  AK Series- Pro Pack",
+    "variantTitle": "6/0"
+  },
+  "Engel Dry Box & Cooler 7Qt Sea Foam": {
+    "url": "https://cdn.shopify.com/s/files/1/0343/7179/7125/files/UC7SF-3.jpg?v=1703192807",
+    "source": "https://engelcoolers.com/products/7qt-drybox-cooler?variant=39443355140229",
+    "match": "manufacturer SKU",
+    "catalogTitle": "ENGEL 7.5-Quart Drybox/Cooler",
+    "variantTitle": "Sea Foam"
+  },
+  "Grundens Deck-Boss Ankle Boots Monument Grey M10": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60008_030_01_a1a7edf9-8b49-4b2d-85f4-90612847e38e.jpg?v=1771620988",
+    "source": "https://grundens.com/products/deck-boss-ankle-boots?variant=42741703540985",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Deck-Boss Ankle Boot",
+    "variantTitle": "Monument Grey / M 10 / Regular"
+  },
+  "Grundens Deck-Boss Ankle Boots High Fives Camo M12": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60008_924_01_57cd3d7a-e764-465a-8944-18521e6d79a8.jpg?v=1771620988",
+    "source": "https://grundens.com/products/deck-boss-ankle-boots?variant=46175316246777",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Deck-Boss Ankle Boot",
+    "variantTitle": "Hi-Fives Camo / M 12 / Regular"
+  },
+  "Grundens Deck-Boss Ankle Boots High Fives Camo M13": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60008_924_01_57cd3d7a-e764-465a-8944-18521e6d79a8.jpg?v=1771620988",
+    "source": "https://grundens.com/products/deck-boss-ankle-boots?variant=46175316279545",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Deck-Boss Ankle Boot",
+    "variantTitle": "Hi-Fives Camo / M 13 / Regular"
+  },
+  "Grundens Deck-Boss Ankle Boots Black Beard M9": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60008_908_01.jpg?v=1771620988",
+    "source": "https://grundens.com/products/deck-boss-ankle-boots?variant=44424122761465",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Deck-Boss Ankle Boot",
+    "variantTitle": "Blackbeard Camo / M 9 / Regular"
+  },
+  "Grundens Deck-Boss Ankle Boots Black Beard M10": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60008_908_01.jpg?v=1771620988",
+    "source": "https://grundens.com/products/deck-boss-ankle-boots?variant=44424122827001",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Deck-Boss Ankle Boot",
+    "variantTitle": "Blackbeard Camo / M 10 / Regular"
+  },
+  "Grundens Deck-Boss Ankle Boots Black Beard M11": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60008_908_01.jpg?v=1771620988",
+    "source": "https://grundens.com/products/deck-boss-ankle-boots?variant=44424122925305",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Deck-Boss Ankle Boot",
+    "variantTitle": "Blackbeard Camo / M 11 / Regular"
+  },
+  "Grundens Deck-Boss Ankle Boots Black Beard M12": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60008_908_01.jpg?v=1771620988",
+    "source": "https://grundens.com/products/deck-boss-ankle-boots?variant=44424122990841",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Deck-Boss Ankle Boot",
+    "variantTitle": "Blackbeard Camo / M 12 / Regular"
+  },
+  "Grundens Deck-Boss Ankle Boots White Squall M9": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60008_101_01.jpg?v=1771620988",
+    "source": "https://grundens.com/products/deck-boss-ankle-boots?variant=42741702066425",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Deck-Boss Ankle Boot",
+    "variantTitle": "White Squall / M 9 / Regular"
+  },
+  "Grundens Deck-Boss Ankle Boots White Squall M10": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60008_101_01.jpg?v=1771620988",
+    "source": "https://grundens.com/products/deck-boss-ankle-boots?variant=42741701869817",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Deck-Boss Ankle Boot",
+    "variantTitle": "White Squall / M 10 / Regular"
+  },
+  "Grundens Deck-Boss Ankle Boots White Squall M11": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60008_101_01.jpg?v=1771620988",
+    "source": "https://grundens.com/products/deck-boss-ankle-boots?variant=42741701902585",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Deck-Boss Ankle Boot",
+    "variantTitle": "White Squall / M 11 / Regular"
+  },
+  "Grundens Deck-Boss Ankle Boots White Squall M12": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60008_101_01.jpg?v=1771620988",
+    "source": "https://grundens.com/products/deck-boss-ankle-boots?variant=42741701935353",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Deck-Boss Ankle Boot",
+    "variantTitle": "White Squall / M 12 / Regular"
+  },
+  "Grundens Women's Deck-Boss Ankle Boots  Gulf Blue W6": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60011_458_01.jpg?v=1774993215",
+    "source": "https://grundens.com/products/womens-deck-boss-ankle-boots?variant=44424196522233",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Women's Deck-Boss Ankle Boot",
+    "variantTitle": "Gulf Blue / W 6"
+  },
+  "Grundens Women's Deck-Boss Ankle Boots  Dusty Rose W10": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60011_622_01.jpg?v=1774993215",
+    "source": "https://grundens.com/products/womens-deck-boss-ankle-boots?variant=44424196882681",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Women's Deck-Boss Ankle Boot",
+    "variantTitle": "Dusty Rose / W 10"
+  },
+  "Grundens Women's Deck-Boss Ankle Boots  Dusty Rose W11": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/60011_622_01.jpg?v=1774993215",
+    "source": "https://grundens.com/products/womens-deck-boss-ankle-boots?variant=44424196915449",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Women's Deck-Boss Ankle Boot",
+    "variantTitle": "Dusty Rose / W 11"
+  },
+  "Grundens Tourney Jacket White XL": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/files/10139_100_01.jpg?v=1764346101",
+    "source": "https://grundens.com/products/tourney-jacket?variant=46175426052345",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Tourney Jacket",
+    "variantTitle": "White / XL"
+  },
+  "Grundens Tourney Jacket Coastal Blue M": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/products/TourneyJacket_CoastalBlue_01.jpg?v=1765936620",
+    "source": "https://grundens.com/products/tourney-jacket?variant=42741717401849",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Tourney Jacket",
+    "variantTitle": "Coastal Blue / M"
+  },
+  "Grundens Tourney Jacket Skyrocket/Grey Mist M": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/products/10139_061_01.jpg?v=1765936620",
+    "source": "https://grundens.com/products/tourney-jacket?variant=43693346717945",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Tourney Jacket",
+    "variantTitle": "Skyrocket/Gray Mist / M"
+  },
+  "Grundens Men's Tourney Jacket Burnt Orange M": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/products/10139_801_01.jpg?v=1765936620",
+    "source": "https://grundens.com/products/tourney-jacket?variant=42741717696761",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Tourney Jacket",
+    "variantTitle": "Burnt Orange / M"
+  },
+  "Grundens Clipper 116 Bib Medium Weight PVC White L": {
+    "url": "https://cdn.shopify.com/s/files/1/0629/3130/4697/products/clipper_116_white_front.jpg?v=1773852206",
+    "source": "https://grundens.com/products/clipper-116-bib-pants?variant=42741639414009",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Clipper 116 Bib",
+    "variantTitle": "White / L"
+  },
+  "Lamson Remix S Series  9+ DYBRK": {
+    "url": "https://cdn.shopify.com/s/files/1/0530/4320/0185/files/RXS-5_REEL-DYBRK_HERO_FR_WEB.jpg?v=1699643778",
+    "source": "https://www.lamsonflyfishing.com/products/remix-s?variant=43478367404217",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Remix S",
+    "variantTitle": "-9+ / Day Break / Reel"
+  },
+  "Lamson Cobalt Fly Rod 9' 11wt 4pc": {
+    "url": "https://cdn.shopify.com/s/files/1/0530/4320/0185/products/C12WTROD_HERO-WEB.png?v=1616536305",
+    "source": "https://www.lamsonflyfishing.com/products/cobalt-saltwater-rod?variant=39326753849529",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Cobalt",
+    "variantTitle": "11WT"
+  },
+  "Lamson Cobalt Fly Rod 9' 12wt 4pc": {
+    "url": "https://cdn.shopify.com/s/files/1/0530/4320/0185/products/C12WTROD_HERO-WEB.png?v=1616536305",
+    "source": "https://www.lamsonflyfishing.com/products/cobalt-saltwater-rod?variant=39326753882297",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Cobalt",
+    "variantTitle": "12WT"
+  },
+  "PowerPro Super Slick V2 80Lb $/yd Moss Green Single": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/v7didalp6xuu2zikwv6p.png?v=1793482760",
+    "source": "https://fishshop.shimano.com/products/powerprosuper8slick-v2?variant=62692152508786",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Super 8 Slick V2",
+    "variantTitle": "80lb / 3000yd / MOSS GREEN"
+  },
+  "Jackall Driftfry Fish Bait 4\" Flashing Wakasagi": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/uojukqsqch5tr91et25b.png?v=1787758300",
+    "source": "https://fishshop.shimano.com/products/drift-fry-4?variant=62235122401650",
+    "match": "manufacturer SKU",
+    "catalogTitle": "DRIFT FRY 4.0",
+    "variantTitle": "4\" (5/pack) / Flashing Wakasagi"
+  },
+  "Jackall Driftfry Fish Bait 4\" Flashing Bait": {
+    "url": "https://cdn.shopify.com/s/files/1/0913/0383/8066/files/hxilo6ml3eksvtcangzo.png?v=1787758300",
+    "source": "https://fishshop.shimano.com/products/drift-fry-4?variant=62235122499954",
+    "match": "manufacturer SKU",
+    "catalogTitle": "DRIFT FRY 4.0",
+    "variantTitle": "4\" (5/pack) / Flashing Bait"
+  },
+  "Redington Grande  7/8/9 Champagne": {
+    "url": "https://cdn.shopify.com/s/files/1/0596/6138/5892/products/RDT_Reels_Grande_Champaigne_Back.jpg?v=1642712712",
+    "source": "https://farbank.com/products/redington-grande-reel?variant=61869440467314",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Grande Reel",
+    "variantTitle": "7/8/9 / Champagne"
+  },
+  "Redington Grande  9/10/11 Marine": {
+    "url": "https://cdn.shopify.com/s/files/1/0596/6138/5892/products/RDT_Reels_Grande_Blue_Back.jpg?v=1642712715",
+    "source": "https://farbank.com/products/redington-grande-reel?variant=61869440631154",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Grande Reel",
+    "variantTitle": "9/10/11 / Marine"
+  },
+  "Plano Z - Series  Tackle Bag 3600": {
+    "url": "https://cdn.shopify.com/s/files/1/0581/3754/2816/files/Plano_PLABZ360_alt1.jpg?v=1716383490",
+    "source": "https://www.planomolding.com/products/z-series-tackle-bag-1592898?variant=50204571435168",
+    "match": "manufacturer SKU",
+    "catalogTitle": "Z-Series™ Tackle Bag",
+    "variantTitle": "Default Title"
+  },
+  "Plano EDGE™ 3700 Terminal Box": {
+    "url": "https://cdn.shopify.com/s/files/1/0581/3754/2816/files/PlanoEdge_PLASE400_alt1.jpg?v=1725575862",
+    "source": "https://www.planomolding.com/products/edge-terminal-box-3700-1592531?variant=50204561473696",
+    "match": "manufacturer SKU",
+    "catalogTitle": "EDGE® Terminal Box 3700®",
+    "variantTitle": "Default Title"
+  },
+  "Plano Edge Flex Crankbait Catcher, PLASE501": {
+    "url": "https://cdn.shopify.com/s/files/1/0581/3754/2816/files/PlanoEdge_PLASE501_alt1.jpg?v=1725575861",
+    "source": "https://www.planomolding.com/products/edge-flex-crankbait-box-1592535?variant=50204559048864",
+    "match": "manufacturer SKU",
+    "catalogTitle": "EDGE® Flex Crankbait Box",
+    "variantTitle": "Default Title"
+  },
+  "Plano EDGE™ Utility Box 3700 Standard": {
+    "url": "https://cdn.shopify.com/s/files/1/0581/3754/2816/files/PlanoEdge_PLASE370_alt1.jpg?v=1725575861",
+    "source": "https://www.planomolding.com/products/edge-utility-box-3700-1592545?variant=50204556296352",
+    "match": "manufacturer SKU",
+    "catalogTitle": "EDGE® 3700®",
+    "variantTitle": "Default Title"
+  },
+  "Plano Edge 3700 Thin": {
+    "url": "https://cdn.shopify.com/s/files/1/0581/3754/2816/files/PlanoEdge_PLASE371_alt1.jpg?v=1787188080",
+    "source": "https://www.planomolding.com/products/edge-thin-utility-box-3700-1592546?variant=50204554985632",
+    "match": "manufacturer SKU",
+    "catalogTitle": "EDGE® Thin 3700®",
+    "variantTitle": "Default Title"
+  },
+  "Z-man TRD Spinz™ Tail Spinners Colorado 3 Pack - Silver": {
+    "url": "https://cdn.shopify.com/s/files/1/0666/9582/3662/products/TSPC-01PK3.jpg?v=1679408565",
+    "source": "https://zmanfishing.com/products/trd-spinz?variant=44681813950766",
+    "match": "manufacturer SKU",
+    "catalogTitle": "TRD SpinZ™",
+    "variantTitle": "Colorado (3-pack) / Silver"
   }
 };
