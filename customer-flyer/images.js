@@ -62,5 +62,10 @@ window.FFO_IMAGES = {
     "url": "https://www.nomadtackle.com/cdn/shop/products/DTX125-S-SAR_300x.png?v=1651726361",
     "source": "https://www.nomadtackle.com/products/dtx-minnow-sinking-125-5",
     "checked": false
+  },
+  "Ohero Gold Series Casting Rod 7'0\" Medium": {
+    "url": "https://www.leefishersports.com/cdn/shop/products/Gold_Series.jpg?v=1566938488",
+    "source": "https://www.leefishersports.com/products/ohero-gold-series-casting-rods",
+    "checked": false
   }
 };
