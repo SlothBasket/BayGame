@@ -1007,5 +1007,45 @@ window.FFO_IMAGES = {
     "url": "https://i5.walmartimages.com/asr/ec635697-1296-4b56-ba13-632071546ca4.e66f4635fdb3f24f21086a51cbe628c9.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768",
     "source": "https://www.walmart.com/ip/PENN-7-Fierce-III-Spinning-Combo-One-Piece-Rod-Size-4000-Reel/818081964",
     "match": "individual product search"
+  },
+  "Scott Fly Rods Sector  9' 12wt 4pc": {
+    "url": "https://stpetes.com/cdn/shop/files/SECTOR1_1400x_2bf35eb1-be39-4067-aaf7-cdd30c69443c.webp?v=1714604465",
+    "source": "https://stpetes.com/collections/sale/products/scott-sector-fly-rod?variant=47565368754483",
+    "match": "Exact S90124 variant assigned model photo"
+  },
+  "Hardy Fortuna Regent Fly Reel Black 11/12": {
+    "url": "https://www.hardyfishing.com/cdn/shop/files/Hardy_FortunaRegentFlyReel_HREFTR12B_alt2.jpg?v=1725919460&width=1920",
+    "source": "https://www.hardyfishing.com/products/fortuna-regent-fly-reel-1573564?variant=45455235612810",
+    "match": "Exact manufacturer SKU HREFTR12B; image viewed"
+  },
+  "Hardy Fortuna Regent Fly Reel Grey Silver 9/10/11": {
+    "url": "https://www.hardyfishing.com/cdn/shop/files/Hardy_FortunaRegentFlyReel_HREFTR10_alt1.jpg?v=1725973173&width=1920",
+    "source": "https://www.hardyfishing.com/products/fortuna-regent-fly-reel-1573564?variant=45455235678346",
+    "match": "Exact manufacturer SKU HREFTR10; image viewed"
+  },
+  "Hardy Fortuna Regent Fly Reel Black 9/10/11": {
+    "url": "https://www.hardyfishing.com/cdn/shop/files/Hardy_FortunaRegentFlyReel_HREFTR10B_alt1.jpg?v=1725973192&width=1920",
+    "source": "https://www.hardyfishing.com/products/fortuna-regent-fly-reel-1573564?variant=45455235645578",
+    "match": "Exact manufacturer SKU HREFTR10B; external image availability unverified"
+  },
+  "Scott Fly Rods Wave 9' 10 wt 4 pc": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/61861102/scott-fly-rods-wave.jpg",
+    "source": "https://www.flfishingoutfitters.com/scott-fly-rods-wave.html",
+    "match": "FFO model-family photo, same rod series"
+  },
+  "Scott Fly Rods Wave 9' 11 wt 4 pc": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/61861102/scott-fly-rods-wave.jpg",
+    "source": "https://www.flfishingoutfitters.com/scott-fly-rods-wave.html",
+    "match": "FFO model-family photo, same rod series"
+  },
+  "Scott Fly Rods Wave 9' 12 wt 4 pc": {
+    "url": "https://cdn.shoplightspeed.com/shops/633555/files/61861102/scott-fly-rods-wave.jpg",
+    "source": "https://www.flfishingoutfitters.com/scott-fly-rods-wave.html",
+    "match": "FFO model-family photo, same rod series"
+  },
+  "Hardy Ultralite SDS Fly Reels Fresh Water": {
+    "url": "https://www.anglingdirect.co.uk/cdn-cgi/image/width%3D700%2Cheight%3D700%2Cformat%3Dauto%2Cquality%3D80/media/catalog/product/H/a/Hardy_Ultralite_SDS_Fly_Reel_1.jpg",
+    "source": "https://www.anglingdirect.co.uk/hardy-ultralite-sds-fly-reel",
+    "match": "SDS model family photo; exact size and image availability not independently verified"
   }
 };
