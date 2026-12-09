@@ -188,11 +188,45 @@ function normalizeManual(id,input,previous){
  return {row,baseline:previous?.baseline??{ret,offer}};
 }
 
+async function seedStPeteDecember8(db){
+ const raw=process.env.MANUAL_BATCH_20261208_STPETE;
+ if(!raw)return;
+ const batch=JSON.parse(raw);
+ if(!Array.isArray(batch)||batch.length!==8||new Set(batch.map(x=>x[0])).size!==8)throw Error('Invalid St Pete import');
+ const entries=batch.map(x=>{
+  const [sku,name,cost,ret,sold,received]=x;
+  if(!/^\d{12}$/.test(sku))throw Error('Invalid import System ID');
+  const offer=suggestedDoorbuster(ret,cost,'Fly fishing').price;
+  if(!(offer>cost&&offer<=ret*.7))throw Error('Unsafe proposed import price');
+  const id='manual-20261208-0000-4000-8000-'+sku;
+  return {id,value:normalizeManual(id,{row:{store:'St. Pete',cat:'Fly fishing',name,sku,qty:1,cost,ret,offer,sold,received,status:'Review'}})};
+ });
+ const client=await db.connect();
+ try{
+  await client.query('BEGIN');
+  await client.query('CREATE TABLE IF NOT EXISTS holiday_imports (id text PRIMARY KEY, imported_at timestamptz NOT NULL DEFAULT now())');
+  const marker=await client.query("INSERT INTO holiday_imports(id) VALUES($1) ON CONFLICT DO NOTHING RETURNING id",['stpete-fly-20261208']);
+  if(!marker.rowCount){await client.query('COMMIT');return;}
+  const prior=await client.query("SELECT value FROM holiday_edits WHERE field='manual'");
+  const existing=[...candidates,...prior.rows.map(x=>x.value?.row).filter(Boolean)];
+  const norm=x=>String(x??'').trim().replace(/\s+/g,' ').toLowerCase();
+  let inserted=0;
+  for(const {id,value} of entries){
+   const row=value.row;
+   if(existing.some(x=>x.store===row.store&&(String(x.sku??'')===row.sku||norm(x.name)===norm(row.name))))continue;
+   const result=await client.query("INSERT INTO holiday_edits(id,field,value,rev) VALUES($1,'manual',$2::jsonb,1) ON CONFLICT DO NOTHING",[id,JSON.stringify(value)]);
+   inserted+=result.rowCount;
+  }
+  await client.query('COMMIT');
+  console.log('St Pete Dec 8 import complete: '+inserted+' new rows, '+(entries.length-inserted)+' existing/skipped');
+ }catch(e){await client.query('ROLLBACK');throw e;}finally{client.release();}
+}
+
 let pool, setup;
 async function database(){
  if(!process.env.DATABASE_URL)return null;
  if(!pool){const {Pool}=require('./.ffo-deps/node_modules/pg');pool=new Pool({connectionString:process.env.DATABASE_URL,max:3,connectionTimeoutMillis:5000});}
- if(!setup){setup=pool.query('CREATE TABLE IF NOT EXISTS holiday_edits (id text NOT NULL, field text NOT NULL, value jsonb, rev integer NOT NULL, updated_at timestamptz NOT NULL DEFAULT now(), PRIMARY KEY (id,field))').catch(e=>{setup=null;throw e;});}
+ if(!setup){setup=pool.query('CREATE TABLE IF NOT EXISTS holiday_edits (id text NOT NULL, field text NOT NULL, value jsonb, rev integer NOT NULL, updated_at timestamptz NOT NULL DEFAULT now(), PRIMARY KEY (id,field))').then(()=>seedStPeteDecember8(pool)).catch(e=>{setup=null;throw e;});}
  await setup;return pool;
 }
 function json(res,status,data){res.setHeader('Content-Type','application/json; charset=utf-8');res.statusCode=status;res.end(JSON.stringify(data));}
