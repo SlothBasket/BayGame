@@ -1892,6 +1892,97 @@ window.FFO_OFFERS = [
     "regular": 22.99,
     "sale": 15.99,
     "unit": "each"
+  },
+  {
+    "store": "St. Pete",
+    "dates": "Dec 11–12",
+    "category": "Fly fishing",
+    "name": "Scott Fly Rods Sector  9' 12wt 4pc",
+    "regular": 1045,
+    "sale": 729.99,
+    "unit": "each"
+  },
+  {
+    "store": "St. Pete",
+    "dates": "Dec 11–12",
+    "category": "Fly fishing",
+    "name": "Hardy Fortuna Regent Fly Reel Black 11/12",
+    "regular": 919.99,
+    "sale": 639.99,
+    "unit": "each",
+    "group": "Hardy Fortuna Regent Fly Reel",
+    "color": "Black",
+    "size": "11/12 wt"
+  },
+  {
+    "store": "St. Pete",
+    "dates": "Dec 11–12",
+    "category": "Fly fishing",
+    "name": "Hardy Fortuna Regent Fly Reel Grey Silver 9/10/11",
+    "regular": 819.99,
+    "sale": 569.99,
+    "unit": "each",
+    "group": "Hardy Fortuna Regent Fly Reel",
+    "color": "Grey Silver",
+    "size": "9/10/11 wt"
+  },
+  {
+    "store": "St. Pete",
+    "dates": "Dec 11–12",
+    "category": "Fly fishing",
+    "name": "Hardy Fortuna Regent Fly Reel Black 9/10/11",
+    "regular": 819.99,
+    "sale": 569.99,
+    "unit": "each",
+    "group": "Hardy Fortuna Regent Fly Reel",
+    "color": "Black",
+    "size": "9/10/11 wt"
+  },
+  {
+    "store": "St. Pete",
+    "dates": "Dec 11–12",
+    "category": "Fly fishing",
+    "name": "Scott Fly Rods Wave 9' 10 wt 4 pc",
+    "regular": 675,
+    "sale": 469.99,
+    "unit": "each",
+    "group": "Scott Wave Fly Rod · 9' · 4 pc",
+    "color": "",
+    "size": "10 wt"
+  },
+  {
+    "store": "St. Pete",
+    "dates": "Dec 11–12",
+    "category": "Fly fishing",
+    "name": "Scott Fly Rods Wave 9' 11 wt 4 pc",
+    "regular": 675,
+    "sale": 469.99,
+    "unit": "each",
+    "group": "Scott Wave Fly Rod · 9' · 4 pc",
+    "color": "",
+    "size": "11 wt"
+  },
+  {
+    "store": "St. Pete",
+    "dates": "Dec 11–12",
+    "category": "Fly fishing",
+    "name": "Scott Fly Rods Wave 9' 12 wt 4 pc",
+    "regular": 675,
+    "sale": 469.99,
+    "unit": "each",
+    "group": "Scott Wave Fly Rod · 9' · 4 pc",
+    "color": "",
+    "size": "12 wt"
+  },
+  {
+    "store": "St. Pete",
+    "dates": "Dec 11–12",
+    "category": "Fly fishing",
+    "name": "Hardy Ultralite SDS Fly Reels Fresh Water",
+    "regular": 480,
+    "sale": 334.99,
+    "unit": "each",
+    "displayName": "Hardy Ultralite SDS 10000 Fly Reel · 10/11 wt"
   }
 ];
 window.FFO_PREVIEW = true;
