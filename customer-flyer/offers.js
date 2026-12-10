@@ -7,7 +7,10 @@ window.FFO_OFFERS = [
     "name": "Scott Fly Rods Wave 9' 8 wt 4 pc",
     "regular": 675,
     "sale": 449.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Scott Wave Fly Rod · 9' · 4 pc",
+    "size": "8 wt",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "Tampa",
@@ -34,7 +37,10 @@ window.FFO_OFFERS = [
     "name": "Scott Fly Rods Wave 9' 9 wt 4 pc",
     "regular": 675,
     "sale": 449.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Scott Wave Fly Rod · 9' · 4 pc",
+    "size": "9 wt",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "Tampa",
@@ -97,7 +103,10 @@ window.FFO_OFFERS = [
     "name": "Bait Buster Ballyhoo 1/2\" sq. 8' 1.5 Lb/Ft Green",
     "regular": 190.99,
     "sale": 129.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Bait Buster Ballyhoo Cast Net · 1/2\" mesh · 1.5 lb/ft · Green",
+    "size": "8'",
+    "sizeLabel": "Radius"
   },
   {
     "store": "Tampa",
@@ -106,7 +115,10 @@ window.FFO_OFFERS = [
     "name": "Echo Boost Blue Fly Rod 9' 12wt 4pc",
     "regular": 289.99,
     "sale": 199.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Echo Boost Blue Fly Rod · 9' · 4 pc",
+    "size": "12 wt",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "Tampa",
@@ -115,7 +127,10 @@ window.FFO_OFFERS = [
     "name": "Echo Boost Blue Fly Rod 9' 11wt 4pc",
     "regular": 289.99,
     "sale": 199.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Echo Boost Blue Fly Rod · 9' · 4 pc",
+    "size": "11 wt",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "Tampa",
@@ -133,7 +148,10 @@ window.FFO_OFFERS = [
     "name": "Bait Buster Ballyhoo 1/2\" sq. 6' 1.5 Lb/Ft Green",
     "regular": 140.99,
     "sale": 89.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Bait Buster Ballyhoo Cast Net · 1/2\" mesh · 1.5 lb/ft · Green",
+    "size": "6'",
+    "sizeLabel": "Radius"
   },
   {
     "store": "Tampa",
@@ -142,7 +160,10 @@ window.FFO_OFFERS = [
     "name": "Cortland Line Guide WF7F Sea Foam 100 Ft",
     "regular": 89.99,
     "sale": 64.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Cortland Line Guide · Sea Foam · 100 ft",
+    "size": "WF7F",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "Tampa",
@@ -160,7 +181,10 @@ window.FFO_OFFERS = [
     "name": "Cortland Line Guide WF9F Sea Foam 100 Ft",
     "regular": 89.99,
     "sale": 64.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Cortland Line Guide · Sea Foam · 100 ft",
+    "size": "WF9F",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "Tampa",
@@ -187,7 +211,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 2/0 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "2/0",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Tampa",
@@ -197,9 +224,10 @@ window.FFO_OFFERS = [
     "regular": 10.99,
     "sale": 7.99,
     "unit": "each",
-    "group": "Rapala DT (Dives-To) Crankbait 2-1/4\"(DT10)",
+    "group": "Rapala DT (Dives-To) Series Crankbait",
     "color": "Shad",
-    "size": ""
+    "size": "DT10 · 2-1/4\"",
+    "sizeLabel": "Model / size"
   },
   {
     "store": "Tampa",
@@ -208,7 +236,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 8 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "8",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Tampa",
@@ -217,7 +248,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 6 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "6",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Tampa",
@@ -226,7 +260,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 10 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "10",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Tampa",
@@ -236,9 +273,10 @@ window.FFO_OFFERS = [
     "regular": 10.99,
     "sale": 7.99,
     "unit": "each",
-    "group": "Rapala DT (Dives-To) Crankbait 2-1/4\"(DT10)",
+    "group": "Rapala DT (Dives-To) Series Crankbait",
     "color": "Hot Mustard",
-    "size": ""
+    "size": "DT10 · 2-1/4\"",
+    "sizeLabel": "Model / size"
   },
   {
     "store": "Tampa",
@@ -247,7 +285,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 4 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "4",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Tampa",
@@ -257,9 +298,10 @@ window.FFO_OFFERS = [
     "regular": 11.99,
     "sale": 7.99,
     "unit": "each",
-    "group": "Rapala DT (Dives-To) Crankbait 2-1/4\"(DT10)",
+    "group": "Rapala DT (Dives-To) Series Crankbait",
     "color": "Smash",
-    "size": ""
+    "size": "DT10 · 2-1/4\"",
+    "sizeLabel": "Model / size"
   },
   {
     "store": "Tampa",
@@ -268,7 +310,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Gold Series Spinning Rod 7'6\" Heavy",
     "regular": 69.99,
     "sale": 39.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Gold Series Spinning Rod · 7'6\"",
+    "size": "Heavy",
+    "sizeLabel": "Power"
   },
   {
     "store": "Tampa",
@@ -277,7 +322,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Gold Series Spinning Rod 7'6\" Medium",
     "regular": 69.99,
     "sale": 39.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Gold Series Spinning Rod · 7'6\"",
+    "size": "Medium",
+    "sizeLabel": "Power"
   },
   {
     "store": "Tampa",
@@ -287,9 +335,10 @@ window.FFO_OFFERS = [
     "regular": 10.99,
     "sale": 7.99,
     "unit": "each",
-    "group": "Rapala DT (Dives-To) Crankbait 2-3/4\"(DT16)",
+    "group": "Rapala DT (Dives-To) Series Crankbait",
     "color": "Hot Mustard",
-    "size": ""
+    "size": "DT16 · 2-3/4\"",
+    "sizeLabel": "Model / size"
   },
   {
     "store": "Tampa",
@@ -299,9 +348,10 @@ window.FFO_OFFERS = [
     "regular": 10.99,
     "sale": 7.99,
     "unit": "each",
-    "group": "Rapala DT (Dives-To) Crankbait 2-3/4\"(DT16)",
+    "group": "Rapala DT (Dives-To) Series Crankbait",
     "color": "Silver",
-    "size": ""
+    "size": "DT16 · 2-3/4\"",
+    "sizeLabel": "Model / size"
   },
   {
     "store": "Tampa",
@@ -319,7 +369,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Gold Series Spinning Rod 7'6\" Medium Light",
     "regular": 69.99,
     "sale": 39.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Gold Series Spinning Rod · 7'6\"",
+    "size": "Medium Light",
+    "sizeLabel": "Power"
   },
   {
     "store": "Tampa",
@@ -329,9 +382,10 @@ window.FFO_OFFERS = [
     "regular": 10.99,
     "sale": 7.99,
     "unit": "each",
-    "group": "Rapala DT (Dives-To) Crankbait 2-3/4\"(DT16)",
+    "group": "Rapala DT (Dives-To) Series Crankbait",
     "color": "Shad",
-    "size": ""
+    "size": "DT16 · 2-3/4\"",
+    "sizeLabel": "Model / size"
   },
   {
     "store": "Tampa",
@@ -388,7 +442,8 @@ window.FFO_OFFERS = [
     "unit": "yd",
     "group": "Daiwa J-Braid x8 Grand · by the yard",
     "color": "Chartreuse",
-    "size": "30Lb"
+    "size": "30 lb",
+    "sizeLabel": "Test weight"
   },
   {
     "store": "Tampa",
@@ -400,7 +455,8 @@ window.FFO_OFFERS = [
     "unit": "yd",
     "group": "Daiwa J-Braid x8 Grand · by the yard",
     "color": "Chartreuse",
-    "size": "10Lb"
+    "size": "10 lb",
+    "sizeLabel": "Test weight"
   },
   {
     "store": "Tampa",
@@ -412,7 +468,8 @@ window.FFO_OFFERS = [
     "unit": "yd",
     "group": "Daiwa J-Braid x8 Grand · by the yard",
     "color": "Chartreuse",
-    "size": "15Lb"
+    "size": "15 lb",
+    "sizeLabel": "Test weight"
   },
   {
     "store": "Tampa",
@@ -498,9 +555,10 @@ window.FFO_OFFERS = [
     "regular": 79.99,
     "sale": 54.99,
     "unit": "each",
-    "group": "Engel Dry Box & Cooler 13Qt",
+    "group": "Engel Dry Box & Cooler",
     "color": "Grassland",
-    "size": ""
+    "size": "13 qt",
+    "sizeLabel": "Capacity"
   },
   {
     "store": "Tampa",
@@ -510,9 +568,10 @@ window.FFO_OFFERS = [
     "regular": 79.99,
     "sale": 54.99,
     "unit": "each",
-    "group": "Engel Dry Box & Cooler 13Qt",
+    "group": "Engel Dry Box & Cooler",
     "color": "Radiant Red",
-    "size": ""
+    "size": "13 qt",
+    "sizeLabel": "Capacity"
   },
   {
     "store": "Tampa",
@@ -522,9 +581,10 @@ window.FFO_OFFERS = [
     "regular": 79.99,
     "sale": 54.99,
     "unit": "each",
-    "group": "Engel Dry Box & Cooler 13Qt",
+    "group": "Engel Dry Box & Cooler",
     "color": "Yellow",
-    "size": ""
+    "size": "13 qt",
+    "sizeLabel": "Capacity"
   },
   {
     "store": "Tampa",
@@ -567,9 +627,10 @@ window.FFO_OFFERS = [
     "regular": 79.99,
     "sale": 54.99,
     "unit": "each",
-    "group": "Engel Dry Box & Cooler 13Qt",
+    "group": "Engel Dry Box & Cooler",
     "color": "Hi-Vis Orange",
-    "size": ""
+    "size": "13 qt",
+    "sizeLabel": "Capacity"
   },
   {
     "store": "Tampa",
@@ -579,9 +640,10 @@ window.FFO_OFFERS = [
     "regular": 69.99,
     "sale": 44.99,
     "unit": "each",
-    "group": "Engel Dry Box & Cooler 7Qt",
+    "group": "Engel Dry Box & Cooler",
     "color": "Sea Foam",
-    "size": ""
+    "size": "7 qt",
+    "sizeLabel": "Capacity"
   },
   {
     "store": "St. Pete",
@@ -623,7 +685,10 @@ window.FFO_OFFERS = [
     "name": "Lamson Guru S-Series -5+ Blaze",
     "regular": 299.99,
     "sale": 199.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lamson Guru S-Series Fly Reel · Blaze",
+    "size": "-5+",
+    "sizeLabel": "Reel size"
   },
   {
     "store": "St. Pete",
@@ -632,7 +697,10 @@ window.FFO_OFFERS = [
     "name": "Lamson Guru S-Series -3+ Blaze",
     "regular": 299.99,
     "sale": 199.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lamson Guru S-Series Fly Reel · Blaze",
+    "size": "-3+",
+    "sizeLabel": "Reel size"
   },
   {
     "store": "St. Pete",
@@ -659,7 +727,10 @@ window.FFO_OFFERS = [
     "name": "Cortland Line Guide WF8F Sea Foam 100 Ft",
     "regular": 89.99,
     "sale": 64.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Cortland Line Guide · Sea Foam · 100 ft",
+    "size": "WF8F",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "St. Pete",
@@ -668,7 +739,10 @@ window.FFO_OFFERS = [
     "name": "Cortland Line Guide WF10F Sea Foam 100 Ft",
     "regular": 89.99,
     "sale": 64.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Cortland Line Guide · Sea Foam · 100 ft",
+    "size": "WF10F",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "St. Pete",
@@ -722,7 +796,10 @@ window.FFO_OFFERS = [
     "name": "Tsunami Carbon Shield II Spinning Rod 7'0\" Medium 10-20 lb",
     "regular": 119.99,
     "sale": 89.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Tsunami Carbon Shield II Spinning Rod · 7'0\"",
+    "size": "Medium · 10–20 lb",
+    "sizeLabel": "Power / line rating"
   },
   {
     "store": "St. Pete",
@@ -740,7 +817,10 @@ window.FFO_OFFERS = [
     "name": "Tsunami Carbon Shield II Spinning Rod 7'0\" Medium-Heavy 10-30 lb",
     "regular": null,
     "sale": 89.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Tsunami Carbon Shield II Spinning Rod · 7'0\"",
+    "size": "Medium Heavy · 10–30 lb",
+    "sizeLabel": "Power / line rating"
   },
   {
     "store": "St. Pete",
@@ -758,7 +838,10 @@ window.FFO_OFFERS = [
     "name": "Daiwa Darkwater Saltwater Spinning Rod 7'0\" M",
     "regular": 249.99,
     "sale": 119.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Daiwa Darkwater Saltwater Spinning Rod · 7'0\"",
+    "size": "Medium",
+    "sizeLabel": "Power"
   },
   {
     "store": "St. Pete",
@@ -767,7 +850,10 @@ window.FFO_OFFERS = [
     "name": "Daiwa Darkwater Saltwater Spinning Rod 7'0\" H",
     "regular": 249.99,
     "sale": 119.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Daiwa Darkwater Saltwater Spinning Rod · 7'0\"",
+    "size": "Heavy",
+    "sizeLabel": "Power"
   },
   {
     "store": "St. Pete",
@@ -821,7 +907,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 8 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "8",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "St. Pete",
@@ -830,7 +919,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 4/0 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "4/0",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "St. Pete",
@@ -839,7 +931,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 6/0 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "6/0",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "St. Pete",
@@ -902,7 +997,10 @@ window.FFO_OFFERS = [
     "name": "Penn Battle III 2500 LE Spinning Combo 7' 1pc Medium Light",
     "regular": 179.99,
     "sale": 119.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Penn Battle III LE Spinning Combo · 7' · 1 pc",
+    "size": "2500 · Medium Light",
+    "sizeLabel": "Reel size / rod power"
   },
   {
     "store": "St. Pete",
@@ -920,7 +1018,10 @@ window.FFO_OFFERS = [
     "name": "Penn Battle III 5000 LE Spinning Combo 7' 1pc Medium Heavy",
     "regular": 199.99,
     "sale": 139.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Penn Battle III LE Spinning Combo · 7' · 1 pc",
+    "size": "5000 · Medium Heavy",
+    "sizeLabel": "Reel size / rod power"
   },
   {
     "store": "St. Pete",
@@ -932,7 +1033,8 @@ window.FFO_OFFERS = [
     "unit": "yd",
     "group": "PowerPro Super Slick V2 · by the yard",
     "color": "Moss Green",
-    "size": "50Lb"
+    "size": "50 lb",
+    "sizeLabel": "Test weight"
   },
   {
     "store": "St. Pete",
@@ -944,7 +1046,8 @@ window.FFO_OFFERS = [
     "unit": "yd",
     "group": "PowerPro Super Slick V2 · by the yard",
     "color": "Moss Green",
-    "size": "80Lb"
+    "size": "80 lb",
+    "sizeLabel": "Test weight"
   },
   {
     "store": "St. Pete",
@@ -1099,7 +1202,8 @@ window.FFO_OFFERS = [
     "unit": "each",
     "group": "Lee Fisher Sports Hip Wader Boot",
     "color": "",
-    "size": "12"
+    "size": "12",
+    "sizeLabel": "Boot size"
   },
   {
     "store": "St. Pete",
@@ -1111,7 +1215,8 @@ window.FFO_OFFERS = [
     "unit": "each",
     "group": "Lee Fisher Sports Hip Wader Boot",
     "color": "",
-    "size": "10"
+    "size": "10",
+    "sizeLabel": "Boot size"
   },
   {
     "store": "St. Pete",
@@ -1123,7 +1228,8 @@ window.FFO_OFFERS = [
     "unit": "each",
     "group": "Lee Fisher Sports Hip Wader Boot",
     "color": "",
-    "size": "9"
+    "size": "9",
+    "sizeLabel": "Boot size"
   },
   {
     "store": "Lakeland",
@@ -1132,7 +1238,10 @@ window.FFO_OFFERS = [
     "name": "Lamson Cobalt Fly Rod 9' 12wt 4pc",
     "regular": 479.99,
     "sale": 329.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lamson Cobalt Fly Rod · 9' · 4 pc",
+    "size": "12 wt",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "Lakeland",
@@ -1141,7 +1250,10 @@ window.FFO_OFFERS = [
     "name": "Lamson Cobalt Fly Rod 9' 11wt 4pc",
     "regular": 479.99,
     "sale": 329.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Lamson Cobalt Fly Rod · 9' · 4 pc",
+    "size": "11 wt",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "Lakeland",
@@ -1201,7 +1313,10 @@ window.FFO_OFFERS = [
     "name": "Jack Cast Net 3/8\" sq. 5' 0.75 Lb/ft White",
     "regular": 57.99,
     "sale": 39.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jack Cast Net · 3/8\" mesh · 0.75 lb/ft · White",
+    "size": "5'",
+    "sizeLabel": "Radius"
   },
   {
     "store": "Lakeland",
@@ -1210,7 +1325,10 @@ window.FFO_OFFERS = [
     "name": "Jack Cast Net 3/8\" sq. 4.5' 0.75 Lb/ft White",
     "regular": 50.99,
     "sale": 34.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Jack Cast Net · 3/8\" mesh · 0.75 lb/ft · White",
+    "size": "4.5'",
+    "sizeLabel": "Radius"
   },
   {
     "store": "Lakeland",
@@ -1228,7 +1346,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 1/0 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "1/0",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Lakeland",
@@ -1238,9 +1359,10 @@ window.FFO_OFFERS = [
     "regular": 15.99,
     "sale": 8.99,
     "unit": "each",
-    "group": "Jackall Driftfry Fish Bait 5.2\"",
+    "group": "Jackall Driftfry Fish Bait",
     "color": "Sweet Wakasagi",
-    "size": ""
+    "size": "5.2\"",
+    "sizeLabel": "Length"
   },
   {
     "store": "Lakeland",
@@ -1249,7 +1371,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 2/0 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "2/0",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Lakeland",
@@ -1259,9 +1384,10 @@ window.FFO_OFFERS = [
     "regular": 15.99,
     "sale": 8.99,
     "unit": "each",
-    "group": "Jackall Driftfry Fish Bait 4\"",
+    "group": "Jackall Driftfry Fish Bait",
     "color": "Flashing Wakasagi",
-    "size": ""
+    "size": "4\"",
+    "sizeLabel": "Length"
   },
   {
     "store": "Lakeland",
@@ -1271,9 +1397,10 @@ window.FFO_OFFERS = [
     "regular": 15.99,
     "sale": 8.99,
     "unit": "each",
-    "group": "Jackall Driftfry Fish Bait 5.2\"",
+    "group": "Jackall Driftfry Fish Bait",
     "color": "Dark Thunder Clear Silver",
-    "size": ""
+    "size": "5.2\"",
+    "sizeLabel": "Length"
   },
   {
     "store": "Lakeland",
@@ -1303,7 +1430,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 10 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "10",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Lakeland",
@@ -1313,9 +1443,10 @@ window.FFO_OFFERS = [
     "regular": 15.99,
     "sale": 8.99,
     "unit": "each",
-    "group": "Jackall Driftfry Fish Bait 4\"",
+    "group": "Jackall Driftfry Fish Bait",
     "color": "Flashing Bait",
-    "size": ""
+    "size": "4\"",
+    "sizeLabel": "Length"
   },
   {
     "store": "Lakeland",
@@ -1336,7 +1467,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 6 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "6",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Lakeland",
@@ -1426,7 +1560,8 @@ window.FFO_OFFERS = [
     "unit": "yd",
     "group": "SpiderWire DURA Braid · by the yard",
     "color": "Hi-Vis Yellow",
-    "size": "50Lb"
+    "size": "50 lb",
+    "sizeLabel": "Test weight"
   },
   {
     "store": "Lakeland",
@@ -1438,7 +1573,8 @@ window.FFO_OFFERS = [
     "unit": "yd",
     "group": "SpiderWire DURA Braid · by the yard",
     "color": "Hi-Vis Yellow",
-    "size": "65Lb"
+    "size": "65 lb",
+    "sizeLabel": "Test weight"
   },
   {
     "store": "Lakeland",
@@ -1450,7 +1586,8 @@ window.FFO_OFFERS = [
     "unit": "yd",
     "group": "SpiderWire DURA Braid · by the yard",
     "color": "Moss Green",
-    "size": "40Lb"
+    "size": "40 lb",
+    "sizeLabel": "Test weight"
   },
   {
     "store": "Lakeland",
@@ -1714,7 +1851,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident Wide Gap Worm 1/0 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident Wide Gap Worm Hooks · Pro Pack",
+    "size": "1/0",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Tarpon",
@@ -1750,7 +1890,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident Wide Gap Worm 6/0 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident Wide Gap Worm Hooks · Pro Pack",
+    "size": "6/0",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Tarpon",
@@ -1759,7 +1902,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 8/0 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "8/0",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Tarpon",
@@ -1768,7 +1914,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident J-Circle Wide Gap 7/0 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident J-Circle Wide Gap Hooks · Pro Pack",
+    "size": "7/0",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Tarpon",
@@ -1777,7 +1926,10 @@ window.FFO_OFFERS = [
     "name": "Ohero Trident Wide Gap Worm 5/0 Pro Pack",
     "regular": 19.99,
     "sale": 9.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Ohero Trident Wide Gap Worm Hooks · Pro Pack",
+    "size": "5/0",
+    "sizeLabel": "Hook size"
   },
   {
     "store": "Tarpon",
@@ -1786,7 +1938,10 @@ window.FFO_OFFERS = [
     "name": "Gamakatsu Shiner Straight Eye Hook Size 5/0 4/pack",
     "regular": 4.99,
     "sale": 3.49,
-    "unit": "each"
+    "unit": "each",
+    "group": "Gamakatsu Shiner Straight Eye Hooks",
+    "size": "5/0 · 4 pack",
+    "sizeLabel": "Hook size / pack"
   },
   {
     "store": "Tarpon",
@@ -1804,7 +1959,10 @@ window.FFO_OFFERS = [
     "name": "Gamakatsu Shiner Straight Eye Hook Size 3/0 5/pack",
     "regular": 3.99,
     "sale": 2.99,
-    "unit": "each"
+    "unit": "each",
+    "group": "Gamakatsu Shiner Straight Eye Hooks",
+    "size": "3/0 · 5 pack",
+    "sizeLabel": "Hook size / pack"
   },
   {
     "store": "Tarpon",
@@ -1843,7 +2001,8 @@ window.FFO_OFFERS = [
     "unit": "each",
     "group": "Lee Fisher Sports Hip Wader Boot",
     "color": "",
-    "size": "12"
+    "size": "12",
+    "sizeLabel": "Boot size"
   },
   {
     "store": "Tarpon",
@@ -1855,7 +2014,8 @@ window.FFO_OFFERS = [
     "unit": "each",
     "group": "Lee Fisher Sports Hip Wader Boot",
     "color": "",
-    "size": "10"
+    "size": "10",
+    "sizeLabel": "Boot size"
   },
   {
     "store": "Tarpon",
@@ -1867,7 +2027,8 @@ window.FFO_OFFERS = [
     "unit": "each",
     "group": "Lee Fisher Sports Hip Wader Boot",
     "color": "",
-    "size": "9"
+    "size": "9",
+    "sizeLabel": "Boot size"
   },
   {
     "store": "Tarpon",
@@ -1951,7 +2112,8 @@ window.FFO_OFFERS = [
     "unit": "each",
     "group": "Scott Wave Fly Rod · 9' · 4 pc",
     "color": "",
-    "size": "10 wt"
+    "size": "10 wt",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "St. Pete",
@@ -1963,7 +2125,8 @@ window.FFO_OFFERS = [
     "unit": "each",
     "group": "Scott Wave Fly Rod · 9' · 4 pc",
     "color": "",
-    "size": "11 wt"
+    "size": "11 wt",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "St. Pete",
@@ -1975,7 +2138,8 @@ window.FFO_OFFERS = [
     "unit": "each",
     "group": "Scott Wave Fly Rod · 9' · 4 pc",
     "color": "",
-    "size": "12 wt"
+    "size": "12 wt",
+    "sizeLabel": "Line weight"
   },
   {
     "store": "St. Pete",
