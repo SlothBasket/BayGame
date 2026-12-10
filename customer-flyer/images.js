@@ -1,4 +1,4 @@
-// Manufacturer and retailer product photography; source links retained.
+// Manufacturer, retailer and user-provided product photos.
 window.FFO_IMAGES = {
   "Ohero Trident J-Circle Wide Gap 1/0 Pro Pack": {
     "url": "https://cdn.shoplightspeed.com/shops/633555/files/44466888/ohero-ohero-trident-j-circle-wide-gap-hook.jpg",
@@ -1047,5 +1047,43 @@ window.FFO_IMAGES = {
     "url": "https://www.anglingdirect.co.uk/cdn-cgi/image/width%3D700%2Cheight%3D700%2Cformat%3Dauto%2Cquality%3D80/media/catalog/product/H/a/Hardy_Ultralite_SDS_Fly_Reel_1.jpg",
     "source": "https://www.anglingdirect.co.uk/hardy-ultralite-sds-fly-reel",
     "match": "SDS model family photo; exact size and image availability not independently verified"
+  },
+  "Rio Bonefish  WF9F Sand/Blue": {
+    "url": "photos/rio-bonefish.webp",
+    "source": "User-provided photo",
+    "match": "Approved representative product photo"
+  },
+  "Abu Garcia Veritas Toro Casting Rod 8'6\" Extra Heavy": {
+    "url": "photos/veritas-toro.webp",
+    "source": "User-provided photo",
+    "match": "Approved representative product photo"
+  },
+  "Tsunami Carbon Shield II Spinning Rod 7'10\" Extra-Heavy 30-65 lb": {
+    "url": "photos/carbon-shield-ii.webp",
+    "source": "User-provided photo",
+    "match": "Approved representative product photo"
+  },
+  "Bubba Blade Carbide Cutters Kit: 8.5\" SS Standard Pliers": {
+    "url": "photos/bubba-carbide.webp",
+    "source": "User-provided photo",
+    "match": "Approved representative product photo"
+  },
+  "Lee Fisher Sports Sea Slayer Hyper Tough Monofilament 20Lb $/yd Clear single": {
+    "url": "photos/sea-slayer.webp",
+    "source": "User-provided photo",
+    "match": "Approved representative product photo",
+    "caption": "Representative spool photo · sold by the yard"
+  },
+  "Lee Fisher Sports Sea Slayer Hyper Tough Monofilament 25Lb $/yd Clear Single": {
+    "url": "photos/sea-slayer.webp",
+    "source": "User-provided photo",
+    "match": "Approved representative product photo",
+    "caption": "Representative spool photo · sold by the yard"
+  },
+  "Calcutta Sunglasses Assorted Styles $22.99": {
+    "url": "photos/calcutta-logo.webp",
+    "source": "User-provided photo",
+    "match": "Approved representative product photo",
+    "caption": "Assorted styles in-store"
   }
 };

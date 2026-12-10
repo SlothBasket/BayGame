@@ -440,9 +440,10 @@ window.FFO_OFFERS = [
     "regular": 0.05,
     "sale": 0.02,
     "unit": "yd",
-    "group": "Lee Fisher Sports Sea Slayer Hyper Tough Mono · by the yard",
-    "color": "Clear",
-    "size": "20Lb"
+    "group": "Lee Fisher Sea Slayer Hyper Tough Mono · Clear · by the yard",
+    "size": "20 lb",
+    "displayName": "Lee Fisher Sea Slayer Hyper Tough Mono · Clear · by the yard · 20 lb",
+    "sizeLabel": "Test weight"
   },
   {
     "store": "Tampa",
@@ -989,9 +990,10 @@ window.FFO_OFFERS = [
     "regular": 0.05,
     "sale": 0.02,
     "unit": "yd",
-    "group": "Lee Fisher Sports Sea Slayer Hyper Tough Mono · by the yard",
-    "color": "Clear",
-    "size": "20Lb"
+    "group": "Lee Fisher Sea Slayer Hyper Tough Mono · Clear · by the yard",
+    "size": "20 lb",
+    "displayName": "Lee Fisher Sea Slayer Hyper Tough Mono · Clear · by the yard · 20 lb",
+    "sizeLabel": "Test weight"
   },
   {
     "store": "St. Pete",
@@ -1010,9 +1012,10 @@ window.FFO_OFFERS = [
     "regular": 0.05,
     "sale": 0.02,
     "unit": "yd",
-    "group": "Lee Fisher Sports Sea Slayer Hyper Tough Mono · by the yard",
-    "color": "Clear",
-    "size": "25Lb"
+    "group": "Lee Fisher Sea Slayer Hyper Tough Mono · Clear · by the yard",
+    "size": "25 lb",
+    "displayName": "Lee Fisher Sea Slayer Hyper Tough Mono · Clear · by the yard · 25 lb",
+    "sizeLabel": "Test weight"
   },
   {
     "store": "St. Pete",
