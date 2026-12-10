@@ -1085,5 +1085,25 @@ window.FFO_IMAGES = {
     "source": "User-provided photo",
     "match": "Approved representative product photo",
     "caption": "Assorted styles in-store"
+  },
+  "Lee Fisher Sports Hip Wader Boot 12": {
+    "url": "photos/hip-waders.webp",
+    "source": "User-supplied in-store product photo",
+    "match": "Shared model photo across sizes"
+  },
+  "Lee Fisher Sports Hip Wader Boot 10": {
+    "url": "photos/hip-waders.webp",
+    "source": "User-supplied in-store product photo",
+    "match": "Shared model photo across sizes"
+  },
+  "Lee Fisher Sports Hip Wader Boot 9": {
+    "url": "photos/hip-waders.webp",
+    "source": "User-supplied in-store product photo",
+    "match": "Shared model photo across sizes"
+  },
+  "Lee Fisher Polarized Sunglasses Bi-Focal": {
+    "url": "photos/lee-fisher-logo.webp",
+    "source": "User-supplied Lee Fisher Sports logo",
+    "match": "Brand logo in place of product photo"
   }
 };
